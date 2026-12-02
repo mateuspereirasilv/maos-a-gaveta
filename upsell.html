@@ -1,0 +1,97 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mãos à Gaveta Upsell</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Nunito+Sans:opsz,wght@6..12,400..800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: página pós-compra, curta e calma; a compra já foi feita
+   IDEA a mesma ficha em três posições: cadeira, cama, pouca força nas mãos
+   PICTURE três cartões lado a lado da mesma atividade adaptada
+   COLOUR branco, tinta quase preta, verde-gaveta #0d5c46, amarelo #ffc629, verde de compra #16a34a
+   TYPE Archivo largo 800 + Nunito Sans
+   LAYOUT faixa de confirmação, título, os três cartões, o que vem, botões; tudo em uma coluna no celular */
+:root{color-scheme:light;--bg:#fff;--ink:#14201b;--soft:#4a5a53;--g:#0d5c46;--g2:#e7f2ee;--y:#ffc629;--y2:#fff6d6;--buy:#16a34a;--buyd:#11813a;--line:#dfe7e3;--paper:#fffdf7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:112%;font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(30px,4.6vw,48px)}
+h2{font-size:clamp(24px,3vw,32px)}
+p{margin:0}
+.band{padding-block:clamp(32px,5vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+.ok{background:var(--g);color:#fff;text-align:center;padding:14px max(5vw,16px);font-weight:700}
+.ok b{color:var(--y)}
+.head{text-align:center;max-width:760px;margin:0 auto}
+.tag{display:inline-block;background:var(--y);font-weight:800;font-size:15px;padding:6px 14px;border-radius:8px;margin-bottom:16px}
+.head p{margin-top:16px;color:var(--soft);font-size:19px}
+.three{display:grid;gap:16px;margin-top:34px}
+@media(min-width:820px){.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 10px 24px rgba(13,92,70,.12)}
+.card .pos{display:inline-block;background:var(--g);color:#fff;font-weight:800;font-size:14px;padding:4px 12px;border-radius:999px;margin-bottom:10px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{font-size:16px}
+.talk{background:var(--y2);border-left:5px solid var(--y);padding:12px 14px;font-weight:800;margin-top:18px;border-radius:0 10px 10px 0;text-align:center}
+.src{text-align:center;color:var(--soft);font-size:15px;margin-top:12px}
+.soft{background:var(--g2)}
+.inc{display:grid;gap:22px;align-items:center}
+@media(min-width:820px){.inc{grid-template-columns:1.1fr .9fr}}
+.inc ul{list-style:none;padding:0;margin:16px 0 0}
+.inc li{padding:7px 0 7px 30px;position:relative}
+.inc li::before{content:"✓";position:absolute;left:4px;color:var(--buy);font-weight:900}
+.offer{background:#fff;border:3px solid var(--buy);border-radius:20px;padding:26px;text-align:center}
+.price{font:800 clamp(48px,6vw,60px)/1 Archivo;color:var(--g);margin:8px 0 4px}
+.offer small{color:var(--soft);display:block;margin-bottom:18px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;background:var(--buy);color:#fff;font:800 19px/1.2 "Nunito Sans";text-decoration:none;padding:18px 20px;border-radius:14px;border:0;cursor:pointer;box-shadow:0 5px 0 var(--buyd)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--buyd)}
+.no{display:inline-block;margin-top:16px;color:var(--soft);font-size:15px}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding:24px max(5vw,16px) calc(24px + env(safe-area-inset-bottom,0px))}
+</style>
+</head><body>
+
+<div class="ok">Compra confirmada. <b>Seu acesso chega no e-mail em instantes.</b></div>
+
+<section class="band">
+  <div class="head">
+    <span class="tag">Antes de ir para o seu acesso</span>
+    <h1>E nos dias em que ela está na cama ou sem força nas mãos?</h1>
+    <p>Tem dia que a pessoa não consegue sentar à mesa ou segurar o pregador. O Kit Adaptado pega 30 atividades do kit e mostra como fazer cada uma em três situações.</p>
+  </div>
+  <div class="wrap">
+    <div class="three">
+      <div class="card"><span class="pos">Na cadeira</span><h3>Roupa no varal</h3><p>Firme a caixa com o antebraço na mesa. A pessoa encaixa o primeiro pregador na ponta do pano e indica onde vai o segundo.</p></div>
+      <div class="card"><span class="pos">Na cama</span><h3>Roupa no varal</h3><p>Ao lado da cama, segure o pano aberto onde ela enxerga bem. Mostre as duas pontas e prenda a que ela escolher com um olhar ou um sim.</p></div>
+      <div class="card"><span class="pos">Pouca força nas mãos</span><h3>Roupa no varal</h3><p>Deixe o pregador já aberto. Aproxime a ponta do pano pela mesa e solte a mola por ela, se preferir.</p></div>
+    </div>
+    <div class="talk">Puxe conversa: em que parte do quintal ficava o varal?</div>
+    <p class="src">Trecho real do Kit Adaptado, ficha 01-01.</p>
+  </div>
+</section>
+
+<section class="band soft">
+  <div class="wrap inc">
+    <div>
+      <h2>O que vem no Kit Adaptado</h2>
+      <ul>
+        <li><b>30 atividades</b> do kit, 3 de cada gaveta</li>
+        <li>Cada uma em <b>3 versões</b>: na cadeira, na cama e com pouca força nas mãos</li>
+        <li>O que o acompanhante prepara, a posição e o que a pessoa faz com a mão, a voz ou o olhar</li>
+        <li>Uma pergunta para puxar conversa em cada ficha</li>
+        <li>Fica na mesma área de membros do seu kit</li>
+      </ul>
+    </div>
+    <div class="offer" id="oferta">
+      <h3>Kit Adaptado</h3>
+      <div class="price">R$ 37</div>
+      <small>Pagamento único. Se você pagou no cartão, é um clique, sem digitar nada de novo.</small>
+      <!-- KIWIFY_UPSELL_BOTOES: colar aqui o código do upsell de um clique gerado no Dashboard da Kiwify (produto principal > Upsell). Os dois botões abaixo são só a aparência e devem ser trocados pelo código. -->
+      <a class="btn" href="KIWIFY_UPSELL_SIM">Sim, quero o Kit Adaptado</a>
+      <a class="no" href="KIWIFY_UPSELL_NAO">Não, obrigado. Quero ir para o meu acesso.</a>
+      <p class="note">Garantia de 7 dias também no Kit Adaptado.</p>
+    </div>
+  </div>
+</section>
+
+<footer>Mãos à Gaveta: Kit de Atividades para Idosos · Produto digital<br>Conteúdo educativo. Não substitui acompanhamento médico, fisioterapêutico ou de terapia ocupacional.</footer>
+</body></html>
