@@ -101,7 +101,8 @@ p{margin:0}
 .pack.best{border:3px solid var(--buy);box-shadow:0 16px 40px rgba(22,163,74,.18)}
 .ribbon{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--y);font-weight:800;padding:6px 16px;border-radius:999px;font-size:15px;white-space:nowrap}
 .price{font:800 clamp(48px,6vw,64px)/1 Archivo;color:var(--g)}
-.price small{font-size:18px;color:var(--soft);font-family:"Nunito Sans";font-weight:700;margin-left:6px}
+.price small{display:block;font-size:16px;line-height:1.35;color:var(--soft);font-family:"Nunito Sans";font-weight:700;margin-top:7px}
+.payment-terms{display:block;font-size:14px;line-height:1.4;color:var(--soft);margin-top:6px}
 .pack ul{list-style:none;padding:0;margin:0}
 .pack li{padding:6px 0 6px 30px;position:relative;border-bottom:1px solid #eef2f0}
 .pack li::before{content:"✓";position:absolute;left:4px;color:var(--buy);font-weight:900}
@@ -254,7 +255,8 @@ footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding
       <div class="pack">
         <h3>Kit Básico</h3>
         <p>Para começar com as atividades leves.</p>
-        <div class="price">R$ 17<small>à vista</small></div>
+        <div class="price">R$ 17<small>ou em até 3x no cartão</small></div>
+        <small class="payment-terms">Pagamento único · sem mensalidade · acesso vitalício</small>
         <ul><li>100 atividades leves (10 de cada gaveta)</li><li>Fichas com passo a passo, variações e Puxe conversa</li><li>Garantia de 7 dias</li><li class="out">As outras 210 atividades</li><li class="out">Brincadeiras de Antigamente</li><li class="out">Ficha de acompanhamento</li></ul>
         <button class="btn ghost" type="button" id="openUp">Quero o Básico</button>
       </div>
@@ -262,7 +264,8 @@ footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding
         <span class="ribbon">Recomendado</span>
         <h3>Kit Completo</h3>
         <p>Todas as gavetas, todos os níveis e os dois bônus.</p>
-        <div class="price">R$ 27<small>à vista</small></div>
+        <div class="price">R$ 27<small>ou em até 3x no cartão</small></div>
+        <small class="payment-terms">Pagamento único · sem mensalidade · acesso vitalício</small>
         <ul><li><b>310 atividades</b> em 10 gavetas, do leve ao desafio</li><li>Inclui as 100 do Básico</li><li>Variação mais fácil e mais difícil em cada ficha</li><li>Bônus: Brincadeiras de Antigamente (52)</li><li>Bônus: Ficha de acompanhamento</li><li>Garantia de 7 dias</li></ul>
         <a class="btn" href="https://pay.kiwify.com.br/nveZybe">Quero o Kit Completo</a>
       </div>
@@ -298,7 +301,7 @@ footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding
   </div>
 </section>
 
-<div class="bar" id="bar"><div class="t"><b>Kit Completo · R$ 27</b> 310 atividades + 2 bônus<small>Acesso imediato · Garantia de 7 dias</small></div><a class="btn" href="#pacotes">Quero o kit</a></div>
+<div class="bar" id="bar"><div class="t"><b>Kit Completo · R$ 27</b> 310 atividades + 2 bônus<small>Pagamento único · Garantia de 7 dias</small></div><a class="btn" href="#pacotes">Quero o kit</a></div>
 
 <footer>Mãos à Gaveta: Kit de Atividades para Idosos · Produto digital<br>Conteúdo educativo. Não substitui acompanhamento médico, fisioterapêutico ou de terapia ocupacional.</footer>
 
@@ -308,7 +311,7 @@ footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding
     <div class="head"><button class="x" type="button" id="closeUp" aria-label="Fechar">×</button><span class="tag" style="margin:0">Antes de continuar</span><h3 id="upT">Por mais <span>R$ 10</span> você leva o kit inteiro</h3></div>
     <div class="cmp"><div><small>Básico</small><b>100</b><small>atividades</small></div><div class="on"><small>Completo</small><b>310</b><small>atividades</small></div></div>
     <ul class="plus"><li>210 atividades a mais, até o nível desafio</li><li>Brincadeiras de Antigamente (52 propostas)</li><li>Ficha de acompanhamento</li></ul>
-    <div class="act"><a class="btn" href="https://pay.kiwify.com.br/nveZybe">Quero o Completo por R$ 27</a><br><a class="skip" href="https://pay.kiwify.com.br/PI3Z9iQ">Não, quero só o Básico por R$ 17</a></div>
+    <div class="act"><small class="payment-terms">Pagamento único em qualquer pacote</small><a class="btn" href="https://pay.kiwify.com.br/nveZybe">Quero o Completo por R$ 27</a><br><a class="skip" href="https://pay.kiwify.com.br/PI3Z9iQ">Não, quero só o Básico por R$ 17</a></div>
   </div>
 </div>
 
