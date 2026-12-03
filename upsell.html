@@ -47,6 +47,9 @@ p{margin:0}
 .no{display:inline-block;margin-top:16px;color:var(--soft);font-size:15px}
 .note{font-size:14px;color:var(--soft);margin-top:14px}
 footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding:24px max(5vw,16px) calc(24px + env(safe-area-inset-bottom,0px))}
+#kiwify-upsell-trigger-QIf6lIN{display:flex!important;align-items:center;justify-content:center;width:100%!important;background:var(--buy)!important;color:#fff!important;font:800 19px/1.2 "Nunito Sans",system-ui,sans-serif!important;padding:18px 20px!important;border-radius:14px!important;border:0!important;cursor:pointer;box-shadow:0 5px 0 var(--buyd)!important}
+#kiwify-upsell-trigger-QIf6lIN:active{transform:translateY(3px);box-shadow:0 2px 0 var(--buyd)!important}
+#kiwify-upsell-cancel-trigger-QIf6lIN{display:inline-block;margin-top:16px;color:var(--soft)!important;font-size:15px!important;text-decoration:underline;cursor:pointer}
 </style>
 <!-- Meta Pixel -->
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2405251006964045');fbq('track','PageView');</script>
@@ -90,9 +93,12 @@ footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding
       <div class="price">R$ 37</div>
       <small>Pagamento único · sem mensalidade · acesso vitalício</small>
       <p class="note">Se você pagou no cartão, é um clique, sem digitar nada de novo.</p>
-      <!-- KIWIFY_UPSELL_BOTOES: colar aqui o código do upsell de um clique gerado no Dashboard da Kiwify (produto principal > Upsell). Os dois botões abaixo são só a aparência e devem ser trocados pelo código. -->
-      <a class="btn" href="KIWIFY_UPSELL_SIM">Sim, quero o Kit Adaptado</a>
-      <a class="no" href="KIWIFY_UPSELL_NAO">Não, obrigado. Quero ir para o meu acesso.</a>
+      <!-- Upsell de 1 clique da Kiwify (Kit Adaptado, oferta QIf6lIN) -->
+      <div id="kiwify-upsell-QIf6lIN" data-upsell-url="" data-downsell-url="" style="--kiwify-upsell-accept-bg:#16a34a;--kiwify-upsell-accept-color:#FFFFFF">
+        <button id="kiwify-upsell-trigger-QIf6lIN">Sim, quero o Kit Adaptado</button>
+        <div id="kiwify-upsell-cancel-trigger-QIf6lIN">Não, obrigado. Quero ir para o meu acesso.</div>
+      </div>
+      <script src="https://snippets.kiwify.com/upsell-v2/upsell.min.js"></script>
       <p class="note">Garantia de 7 dias também no Kit Adaptado.</p>
     </div>
   </div>
