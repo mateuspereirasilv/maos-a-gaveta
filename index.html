@@ -1,150 +1,22 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mãos à Gaveta</title>
-<meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="+300 atividades para idosos com o que você já tem em casa. Fichas prontas de 5 a 15 minutos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Nunito+Sans:opsz,wght@6..12,400..800&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: página de vendas direta, calorosa, adulta (nada infantil)
-   IDEA a gaveta da cozinha aberta: fichas impressas e objetos de verdade em cima da mesa
-   PICTURE pilha de fichas reais do kit em leque, com pregador, feijão e tampinhas desenhados
-   COLOUR branco puro, tinta quase preta, verde-gaveta #0d5c46 dominante, amarelo #ffc629 de destaque, verde de compra #16a34a
-   TYPE Archivo largo 800 para títulos + Nunito Sans para texto
-   LAYOUT laptop: título e CTA à esquerda, fichas à direita; celular: título, fichas, CTA, barra fixa de compra */
 :root{color-scheme:light;--bg:#fff;--ink:#14201b;--soft:#4a5a53;--g:#0d5c46;--g2:#e7f2ee;--y:#ffc629;--y2:#fff6d6;--buy:#16a34a;--buyd:#11813a;--line:#dfe7e3;--paper:#fffdf7}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Archivo,system-ui,sans-serif;font-stretch:112%;font-weight:800;line-height:1.08;letter-spacing:-.02em;margin:0}
-h1{font-size:clamp(34px,5.2vw,58px)}
-h2{font-size:clamp(28px,3.8vw,42px)}
-h3{font-size:21px}
-p{margin:0}
-.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(34px,5.2vw,58px)}h2{font-size:clamp(28px,3.8vw,42px)}h3{font-size:21px}p{margin:0}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}
 .wrap{max-width:1180px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--buy);color:#fff;font:800 19px/1.2 "Nunito Sans";text-decoration:none;padding:18px 30px;border-radius:14px;border:0;cursor:pointer;box-shadow:0 5px 0 var(--buyd);transition:transform .1s}
-.btn:hover{transform:translateY(-2px)}
-.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--buyd)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--buy);color:#fff;font:800 19px/1.2 "Nunito Sans";text-decoration:none;padding:18px 30px;border-radius:14px;border:0;cursor:pointer;box-shadow:0 5px 0 var(--buyd)}
 .btn.ghost{background:#fff;color:var(--g);box-shadow:0 5px 0 #b9cfc6;border:2px solid var(--g)}
-.hero{background:var(--g);color:#fff}
-.hero .wrap{display:grid;gap:40px;align-items:center}
-@media(min-width:900px){.hero .wrap{grid-template-columns:1.05fr .95fr}}
-.tag{display:inline-block;background:var(--y);color:var(--ink);font-weight:800;font-size:15px;padding:6px 14px;border-radius:8px;margin-bottom:18px}
-.hero h1 span{color:var(--y)}
-.hero .sub{font-size:19px;margin:20px 0 28px;color:#e2efe9;max-width:34em}
-.trust{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-size:15px;color:#cfe3db}
-.trust span::before{content:"✓ ";color:var(--y);font-weight:900}
-.stack{position:relative;height:440px;max-width:520px;width:100%;margin:0 auto}
-.card{position:absolute;width:min(300px,74%);background:var(--paper);color:var(--ink);border-radius:10px;padding:18px 18px 16px;box-shadow:0 14px 30px rgba(0,0,0,.28);font-size:13.5px;line-height:1.45}
-.card .id{font-weight:800;color:var(--g);font-size:13px}
-.card h4{font:800 19px/1.15 Archivo;font-stretch:110%;margin:2px 0 6px}
-.card .meta{background:var(--g2);border-radius:6px;padding:5px 8px;margin-bottom:8px;font-weight:700}
-.card ol{margin:0 0 8px;padding-left:18px}
-.card .talk{background:var(--y2);border-left:4px solid var(--y);padding:6px 8px;font-weight:700}
-.c1{left:0;top:40px;transform:rotate(-7deg)}
-.c2{right:0;top:0;transform:rotate(5deg)}
-.c3{left:18%;top:150px;transform:rotate(-1deg);z-index:2}
-.obj{position:absolute;z-index:3}
-.o1{right:-6px;bottom:6px;width:150px}
-.o2{left:-10px;bottom:-4px;width:120px}
-@media(max-width:600px){.stack{height:400px}.card{font-size:12.5px}.c3{left:12%;top:130px}}
-.vil .wrap{display:grid;gap:36px}
-@media(min-width:900px){.vil .wrap{grid-template-columns:1fr 1fr;align-items:center}}
-.quote{font:800 clamp(24px,3vw,32px)/1.2 Archivo;font-stretch:108%;border-left:8px solid var(--y);padding-left:20px;margin-bottom:20px}
-.vs{display:grid;gap:14px}
-@media(min-width:600px){.vs{grid-template-columns:1fr 1fr}}
-.vs div{border-radius:14px;padding:20px}
-.vs .no{background:#f6f1ef}
-.vs .yes{background:var(--g2)}
-.vs h3{font-size:18px;margin-bottom:10px}
-.vs ul{margin:0;padding-left:0;list-style:none}
-.vs li{padding:5px 0 5px 28px;position:relative}
-.vs .no li::before{content:"✕";position:absolute;left:2px;color:#b5452f;font-weight:900}
-.vs .yes li::before{content:"✓";position:absolute;left:2px;color:var(--g);font-weight:900}
-.steps{display:grid;gap:18px;margin-top:34px}
-@media(min-width:760px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.step{background:#fff;border:2px solid var(--line);border-radius:16px;padding:22px}
-.step b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--y);font:800 22px Archivo;margin-bottom:12px}
 .soft{background:var(--g2)}
-.center{text-align:center;max-width:760px;margin:0 auto}
-.center p{margin-top:14px;color:var(--soft)}
-.anat{display:grid;gap:30px;margin-top:36px;align-items:center}
-@media(min-width:900px){.anat{grid-template-columns:1fr 1fr}}
-.big{background:var(--paper);border-radius:14px;padding:26px;box-shadow:0 10px 30px rgba(13,92,70,.15);border:1px solid var(--line);font-size:16px}
-.big h4{font:800 26px/1.1 Archivo;font-stretch:110%;margin:4px 0 10px}
-.big .meta{background:var(--g2);border-radius:8px;padding:8px 12px;margin-bottom:12px;font-weight:700}
-.big ol{padding-left:22px;margin:0 0 12px}
-.big .row{border-top:1px dashed var(--line);padding-top:10px;margin-top:10px}
-.big .talk{background:var(--y2);border-left:5px solid var(--y);padding:10px 12px;font-weight:800;margin-top:12px}
-.why{list-style:none;margin:0;padding:0;display:grid;gap:16px}
-.why li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
-.why i{font-style:normal;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--g);color:#fff;font-weight:900}
-.mods{display:grid;gap:14px;margin-top:34px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
-.mod{background:#fff;border-radius:16px;padding:18px;border:2px solid var(--line);display:flex;gap:12px;align-items:center}
-.mod svg{width:52px;height:52px;flex:none}
-.mod b{display:block;font-size:16px;line-height:1.2}
-.mod small{color:var(--soft);font-size:14px}
-.who{display:grid;gap:18px;margin-top:34px}
-@media(min-width:900px){.who{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.who div{border-radius:16px;padding:24px;background:var(--g);color:#fff}
-.who div:nth-child(2){background:#124a3a}
-.who div:nth-child(3){background:#0a3f31}
-.who h3{color:var(--y);margin-bottom:10px}
-.bon{display:grid;gap:18px;margin-top:30px}
-@media(min-width:760px){.bon{grid-template-columns:1fr 1fr}}
-.bon div{background:var(--y2);border:2px dashed var(--y);border-radius:16px;padding:24px}
-.bon em{font-style:normal;font-weight:800;background:var(--y);padding:3px 10px;border-radius:6px;font-size:14px}
-.bon h3{margin:12px 0 8px}
-.packs{display:grid;gap:22px;margin-top:36px;align-items:stretch}
-@media(min-width:820px){.packs{grid-template-columns:1fr 1.12fr}}
-.pack{background:#fff;border:2px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;position:relative}
-.pack.best{border:3px solid var(--buy);box-shadow:0 16px 40px rgba(22,163,74,.18)}
-.ribbon{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--y);font-weight:800;padding:6px 16px;border-radius:999px;font-size:15px;white-space:nowrap}
-.price{font:800 clamp(48px,6vw,64px)/1 Archivo;color:var(--g)}
-.price small{display:block;font-size:16px;line-height:1.35;color:var(--soft);font-family:"Nunito Sans";font-weight:700;margin-top:7px}
-.payment-terms{display:block;font-size:14px;line-height:1.4;color:var(--soft);margin-top:6px}
-.pack ul{list-style:none;padding:0;margin:0}
-.pack li{padding:6px 0 6px 30px;position:relative;border-bottom:1px solid #eef2f0}
-.pack li::before{content:"✓";position:absolute;left:4px;color:var(--buy);font-weight:900}
-.pack li.out{color:#8a958f}
-.pack li.out::before{content:"✕";color:#c0c7c3}
-.pack .btn{width:100%;margin-top:auto}
-.guar{display:grid;gap:26px;align-items:center;max-width:900px;margin:0 auto}
-@media(min-width:700px){.guar{grid-template-columns:180px 1fr}}
-.seal{width:170px;height:170px;margin:0 auto}
-details{background:#fff;border:2px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:12px}
-summary{font-weight:800;cursor:pointer;font-size:18px}
-details p{margin-top:10px;color:var(--soft)}
-.final{background:var(--g);color:#fff;text-align:center}
-.final p{color:#e2efe9;margin:14px auto 28px;max-width:34em}
-footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding:28px max(5vw,16px) calc(110px + env(safe-area-inset-bottom,0px))}
-.bar{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);z-index:30;width:min(720px,calc(100% - 24px));background:var(--ink);color:#fff;border-radius:18px;padding:10px 10px 10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 12px 30px rgba(0,0,0,.3);transition:transform .35s ease}
-.bar.on{transform:translate(-50%,0)}
-.bar .t{line-height:1.25;font-size:15px}
-.bar .t b{color:var(--y);font-family:Archivo;font-size:17px}
-.bar .t small{display:block;color:#b9cfc6;font-size:13px}
-.bar .btn{padding:12px 20px;font-size:16px;white-space:nowrap;box-shadow:none}
-@media(max-width:420px){.bar .t small{display:none}}
-@media(prefers-reduced-motion:reduce){.bar{transition:none}}
-.modal{position:fixed;inset:0;z-index:50;background:rgba(10,30,24,.72);display:grid;place-items:center;padding:16px}
-.modal[hidden]{display:none}
-.box{background:#fff;border-radius:20px;max-width:460px;width:100%;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35);max-height:calc(100svh - 32px);overflow-y:auto}
-.box .head{background:var(--g);color:#fff;padding:24px 24px 20px;text-align:center;position:relative}
-.box .head h3{font-size:27px;margin-top:10px}
-.box .head h3 span{color:var(--y)}
-.x{position:absolute;top:10px;right:12px;background:none;border:0;color:#fff;font-size:28px;cursor:pointer;width:44px;height:44px}
-.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:20px 20px 6px}
-.cmp div{border-radius:12px;padding:14px;text-align:center;border:2px solid var(--line)}
-.cmp div.on{border-color:var(--buy);background:#effaf2}
-.cmp b{display:block;font:800 32px Archivo;color:var(--g)}
-.cmp small{display:block;color:var(--soft);font-size:14px}
-.plus{padding:10px 24px;margin:0;list-style:none}
-.plus li{padding:4px 0 4px 26px;position:relative}
-.plus li::before{content:"+";position:absolute;left:4px;color:var(--buy);font-weight:900}
-.box .act{padding:8px 20px 22px;text-align:center}
-.box .act .btn{width:100%}
-.skip{display:inline-block;margin-top:14px;color:var(--soft);font-size:15px}
-@media(prefers-reduced-motion:reduce){.btn{transition:none}html{scroll-behavior:auto}}
+.center{text-align:center;max-width:760px;margin:0 auto}.center p{margin-top:14px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <!-- Meta Pixel -->
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','2405251006964045');fbq('track','PageView');</script>
@@ -153,31 +25,105 @@ footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding
 </head><body>
 
 
+<style>
+.hero{background:var(--g);color:#fff}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1fr 1fr}}
+.tag{display:inline-block;background:var(--y);color:var(--ink);font-weight:800;font-size:15px;padding:6px 14px;border-radius:8px;margin-bottom:18px}
+.hero h1 span{color:var(--y)}
+.hero .sub{font-size:19px;margin:20px 0 28px;color:#e2efe9;max-width:34em}
+.trust{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-size:15px;color:#cfe3db}
+.trust span::before{content:"✓ ";color:var(--y);font-weight:900}
+@media(max-width:899px){.hero .wrap>div:first-child{text-align:center}.hero .sub{margin-left:auto;margin-right:auto}.hero .trust{justify-content:center}}
+/* mockup: tablet + celular + ficha impressa */
+.mk{position:relative;height:460px;max-width:540px;width:100%;margin:0 auto}
+.tab{position:absolute;left:0;top:10px;width:78%;aspect-ratio:4/3;background:#1d2522;border-radius:22px;padding:12px;box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.scr{background:#f4f7f5;border-radius:12px;height:100%;overflow:hidden;display:flex;flex-direction:column}
+.scr .top{background:var(--g);color:#fff;font:800 12px Archivo;padding:8px 12px;display:flex;justify-content:space-between}
+.scr .top i{font-style:normal;color:var(--y)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;padding:9px;flex:1}
+.mcard{border-radius:7px;background:var(--c);color:#fff;padding:7px;display:flex;flex-direction:column;justify-content:flex-end;font:800 10px/1.1 Archivo}
+.mcard small{font:600 8.5px "Nunito Sans";opacity:.9}
+.phone{position:absolute;right:0;top:60px;width:34%;aspect-ratio:9/18.5;background:#1d2522;border-radius:26px;padding:8px;box-shadow:0 24px 50px rgba(0,0,0,.4);z-index:2}
+.phone .scr{border-radius:19px;background:var(--paper);padding:10px 9px;font-size:8.5px;line-height:1.35;color:var(--ink);display:block}
+.phone .id{color:var(--g);font-weight:800;font-size:8px}
+.phone h5{font:800 13px/1.1 Archivo;margin:2px 0 5px}
+.phone .meta{background:var(--g2);border-radius:4px;padding:3px 5px;font-weight:700;margin-bottom:5px}
+.phone ol{padding-left:12px;margin:0 0 5px}
+.phone .talk{background:var(--y2);border-left:3px solid var(--y);padding:4px 5px;font-weight:700}
+.phone .dl{margin-top:7px;background:var(--buy);color:#fff;text-align:center;border-radius:6px;padding:5px;font-weight:800}
+.sheet{position:absolute;left:14%;bottom:0;width:46%;background:#fff;border-radius:4px;padding:12px;box-shadow:0 14px 28px rgba(0,0,0,.3);transform:rotate(-6deg);z-index:3;font-size:9px;line-height:1.35;color:var(--ink)}
+.sheet b{display:block;font:800 13px Archivo;margin:2px 0 4px}
+.sheet .ln{height:5px;background:#e6ece9;border-radius:3px;margin:4px 0}
+.sheet .ok{margin-top:6px;border:1.5px dashed var(--g);border-radius:4px;padding:3px 5px;color:var(--g);font-weight:800}
+.peg{position:absolute;z-index:4;right:22%;bottom:18px;width:120px;transform:rotate(18deg)}
+/* mockup em 3D */
+.mk{perspective:1400px}
+.mk::before{content:"";position:absolute;left:6%;right:2%;bottom:4px;height:70px;border-radius:50%;background:rgba(0,0,0,.4);filter:blur(22px)}
+.tab{background:linear-gradient(145deg,#4a5652,#161d1b 55%,#0c110f);transform:rotateY(18deg) rotateX(10deg) rotateZ(-3deg);transform-origin:left center;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.14),-26px 42px 60px rgba(0,0,0,.45)}
+.tab::after{content:"";position:absolute;top:4px;left:50%;width:5px;height:5px;margin-left:-2px;border-radius:50%;background:#3d4a46}
+.scr{position:relative}
+.scr::after{content:"";position:absolute;inset:0;background:linear-gradient(118deg,rgba(255,255,255,.22),rgba(255,255,255,0) 38%);pointer-events:none;border-radius:inherit}
+.mcard{box-shadow:inset 0 -20px 26px rgba(0,0,0,.2),0 2px 4px rgba(0,0,0,.15)}
+.phone{width:38%;top:34px;right:-2%;aspect-ratio:9/18;background:linear-gradient(150deg,#55615d,#161d1b 50%,#0c110f);border-radius:34px;padding:7px;transform:rotateY(-22deg) rotateX(6deg) rotateZ(3deg);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.16),24px 38px 52px rgba(0,0,0,.48)}
+.phone::before{content:"";position:absolute;left:-3px;top:22%;width:3px;height:42px;border-radius:2px;background:#2a3330}
+.phone .isl{position:absolute;top:13px;left:50%;width:30%;height:13px;margin-left:-15%;background:#0b0f0e;border-radius:10px;z-index:3}
+.phone .scr{border-radius:27px;padding:0;display:flex;flex-direction:column;font-size:9.5px;line-height:1.35}
+.phone .sbar{display:flex;justify-content:space-between;align-items:center;background:var(--g);color:#fff;font:800 8.5px 'Nunito Sans';padding:8px 16px 4px;min-height:24px}
+.phone .sbar i{width:15px;height:7px;border:1.5px solid #fff;border-radius:2px;background:linear-gradient(90deg,#fff 70%,transparent 70%)}
+.phone .phh{background:var(--g);color:var(--y);font:800 9px 'Nunito Sans';padding:4px 12px 10px;display:flex;align-items:center;gap:6px}
+.phone .phh svg{width:22px;height:22px;flex:none;background:#fff;border-radius:6px;padding:2px}
+.phone .phb{padding:9px 11px;flex:1;overflow:hidden}
+.phone h5{font-size:14px}
+.phone .dl{box-shadow:0 3px 0 var(--buyd)}
+.mk .cl{position:absolute;z-index:2;left:2%;bottom:-4px;width:54%;height:96px;background:var(--y);border-radius:12px;transform:rotateX(48deg) rotateZ(5deg);box-shadow:0 18px 26px rgba(0,0,0,.35)}
+.mk .cl::after{content:"";position:absolute;left:0;right:0;top:26px;height:8px;background:var(--g)}
+.sheet{background:linear-gradient(170deg,#fff,#f6f3ea);transform:rotateX(22deg) rotateZ(-7deg);box-shadow:0 22px 30px rgba(0,0,0,.38)}
+.peg{filter:drop-shadow(0 8px 8px rgba(0,0,0,.4))}
+@media(max-width:600px){.mk{height:380px}.tab{transform:rotateY(10deg) rotateX(6deg) rotateZ(-2deg)}.phone{transform:rotateY(-12deg) rotateX(4deg) rotateZ(2deg);border-radius:26px;padding:5px}.phone .scr{border-radius:21px;font-size:8px}.phone h5{font-size:12px}.phone .isl{top:9px;height:10px}.peg{width:96px}}
+</style>
 <section class="band hero">
   <div class="wrap">
     <div>
       <span class="tag">Para quem cuida ou trabalha com idosos</span>
       <h1>+300 atividades para idosos com o que <span>já tem na gaveta</span> de casa</h1>
-      <p class="sub">Pregador, feijão, tampinha, baralho, pano de prato. Fichas prontas de 5 a 15 minutos, com passo a passo e uma pergunta para puxar conversa. Sem comprar material e sem cara de coisa de criança.</p>
-      <a class="btn" href="#pacotes">Quero ver os pacotes</a>
-      <div class="trust"><span>Acesso imediato</span><span>Pagamento único</span><span>Garantia de 7 dias</span></div>
+      <p class="sub">Pregador, feijão, tampinha, baralho, pano de prato. São as <b>Atividades de Gaveta</b>: fichas prontas de 5 a 15 minutos, com o passo a passo e uma pergunta para puxar conversa. Você não compra material, e nada tem cara de coisa de criança.</p>
+      <a class="btn" href="#pacotes">Quero as 310 atividades</a>
+      <div class="trust"><span>Acesso imediato</span><span>Para imprimir ou usar no celular</span><span>Garantia de 7 dias</span></div>
     </div>
-    <div class="stack" aria-label="Três fichas do kit">
-      <div class="card c1"><div class="id">Feijão e grãos · 03-01</div><h4>Porção da despensa</h4><div class="meta">5 min · leve · 1 porção de feijão, 2 tigelas, 1 colher</div><ol><li>Ponha uma colher de feijão em cada tigela.</li><li>Confira se as duas parecem igualmente cheias.</li></ol><div class="talk">Como você repartia o feijão quando chegava visita?</div></div>
-      <div class="card c2"><div class="id">Tampinhas · 02-01</div><h4>Par de potes</h4><div class="meta">5 min · leve · 3 tampas grandes e 1 bandeja</div><ol><li>Separe duas tampas do mesmo tamanho.</li><li>Aponte qual pote usaria cada uma.</li></ol><div class="talk">Quais potes eram mais usados na sua cozinha?</div></div>
-      <div class="card c3"><div class="id">Pregadores · 01-01</div><h4>Roupa no varal</h4><div class="meta">5 min · leve · 2 pregadores, 1 pano, 1 caixa baixa</div><ol><li>Prenda duas pontas do pano na borda da caixa.</li><li>Solte uma ponta de cada vez.</li><li>Confira: o pano preso pelas duas pontas e depois solto.</li></ol><div class="talk">Como era o varal da sua primeira casa?</div></div>
-      <svg class="obj o1" viewBox="0 0 150 60" aria-hidden="true"><rect x="8" y="22" width="130" height="16" rx="4" fill="#d9a066"/><rect x="8" y="22" width="130" height="5" rx="2" fill="#e9bd8a"/><rect x="8" y="34" width="130" height="4" fill="#b67f45"/><circle cx="58" cy="30" r="9" fill="none" stroke="#9aa3a0" stroke-width="4"/><rect x="88" y="26" width="50" height="8" rx="2" fill="#c28a52"/></svg>
-      <svg class="obj o2" viewBox="0 0 120 70" aria-hidden="true"><ellipse cx="60" cy="52" rx="56" ry="16" fill="#e8e1d6"/><ellipse cx="60" cy="40" rx="56" ry="16" fill="#fff" stroke="#d7cfc2" stroke-width="2"/><g fill="#6b2f24"><ellipse cx="44" cy="38" rx="7" ry="4.5"/><ellipse cx="58" cy="34" rx="7" ry="4.5"/><ellipse cx="72" cy="39" rx="7" ry="4.5"/><ellipse cx="52" cy="45" rx="7" ry="4.5"/><ellipse cx="66" cy="46" rx="7" ry="4.5"/><ellipse cx="80" cy="33" rx="7" ry="4.5"/></g></svg>
+    <div class="mk" aria-label="Mockup do kit: área de membros no tablet, ficha no celular e ficha impressa">
+      <div class="tab"><div class="scr"><div class="top">Mãos à Gaveta <i>10 gavetas · 310 fichas</i></div><div class="grid" id="mgrid"></div></div></div>
+      <div class="cl" aria-hidden="true"></div>
+      <div class="phone"><span class="isl" aria-hidden="true"></span><div class="scr"><div class="sbar">9:41<i></i></div><div class="phh"><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="20" width="40" height="12" rx="3" fill="#d9a066"/><circle cx="22" cy="26" r="5" fill="none" stroke="#9aa3a0" stroke-width="3"/></svg>Pregadores · 01-01</div><div class="phb"><h5>Roupa no varal</h5><div class="meta">5 min · leve · 2 pregadores, 1 pano</div><ol><li>Prenda duas pontas do pano na borda da caixa.</li><li>Solte uma ponta de cada vez.</li></ol><div class="talk">Como era o varal da sua primeira casa?</div><div class="dl">Baixar PDF</div></div></div></div>
+      <div class="sheet"><span style="color:var(--g);font-weight:800">Feijão e grãos · 03-01</span><b>Porção da despensa</b><div class="ln"></div><div class="ln" style="width:80%"></div><div class="ln" style="width:90%"></div><div class="ok">Feito em: ___/___</div></div>
+      <svg class="peg" viewBox="0 0 150 40" aria-hidden="true"><rect x="4" y="10" width="140" height="18" rx="4" fill="#d9a066"/><rect x="4" y="10" width="140" height="6" rx="3" fill="#e9bd8a"/><circle cx="56" cy="19" r="9" fill="none" stroke="#9aa3a0" stroke-width="4"/></svg>
     </div>
   </div>
 </section>
 
+<style>
+.vil .wrap{display:grid;gap:36px}
+@media(min-width:900px){.vil .wrap{grid-template-columns:1fr 1fr;align-items:center}}
+.quote{font:800 clamp(24px,3vw,32px)/1.2 Archivo;font-stretch:108%;border-left:8px solid var(--y);padding-left:20px;margin-bottom:20px}
+.mech{margin-top:22px;background:var(--y2);border-radius:14px;padding:18px 20px}
+.mech h3{font-size:20px;margin-bottom:6px;color:var(--g)}
+.vs{display:grid;gap:14px}
+@media(min-width:600px){.vs{grid-template-columns:1fr 1fr}}
+.vs div{border-radius:14px;padding:20px}
+.vs .no{background:#f6f1ef}.vs .yes{background:var(--g2)}
+.vs h3{font-size:18px;margin-bottom:10px}
+.vs ul{margin:0;padding:0;list-style:none}
+.vs li{padding:5px 0 5px 28px;position:relative}
+.vs .no li::before{content:"✕";position:absolute;left:2px;color:#b5452f;font-weight:900}
+.vs .yes li::before{content:"✓";position:absolute;left:2px;color:var(--g);font-weight:900}
+</style>
 <section class="band vil">
   <div class="wrap">
     <div>
       <p class="quote">“Isso é coisa de criança.”</p>
       <p>Você imprime uma folha de colorir, compra bolinha colorida, monta uma atividade bonita. A pessoa olha, empurra para o lado e diz que não quer.</p>
       <p style="margin-top:14px">O problema não é ela. É a atividade. Adulto quer fazer coisa de adulto: arrumar, escolher, separar, conversar sobre a vida dele. Com objetos que conhece desde sempre.</p>
+      <div class="mech"><h3>Por isso existem as Atividades de Gaveta</h3><p>Cada atividade parte de um objeto que a pessoa usou a vida inteira: o pregador do varal, o feijão da despensa, o baralho do fim de semana. Ela não sente que está fazendo exercício. Sente que está arrumando, escolhendo e contando como era.</p></div>
     </div>
     <div class="vs">
       <div class="no"><h3>O que costuma dar errado</h3><ul><li>Folha que parece tarefa de escola</li><li>Material caro que você precisa comprar</li><li>Montar tudo do zero toda vez</li><li>Atividade longa que cansa no meio</li></ul></div>
@@ -186,30 +132,121 @@ footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding
   </div>
 </section>
 
+<style>
+.steps{display:grid;gap:18px;margin-top:34px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.step{background:#fff;border:2px solid var(--line);border-radius:16px;padding:22px}
+.step b{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--y);font:800 22px Archivo;margin-bottom:12px}
+.demo{margin:34px auto 0;max-width:900px;background:#fff;border-radius:18px;padding:18px;border:2px solid var(--line)}
+.demo>p{font-size:14px;color:var(--soft);text-align:center;margin-top:12px}
+.demo h3{text-align:center;font-size:19px;margin-bottom:14px}
+.sb{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+@media(min-width:560px){.sb{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.sb li{border:2px solid var(--line);border-radius:14px;padding:10px;background:var(--paper);animation:sbh 9s infinite}
+.sb li:nth-child(2){animation-delay:3s}.sb li:nth-child(3){animation-delay:6s}
+@keyframes sbh{0%,30%{border-color:var(--buy);box-shadow:0 8px 20px rgba(22,163,74,.18)}34%,100%{border-color:var(--line);box-shadow:none}}
+.sb svg{display:block;width:100%;height:auto;max-height:190px}
+.sb p{display:grid;grid-template-columns:30px 1fr;gap:8px;align-items:start;font-size:15px;line-height:1.35;margin-top:8px}
+.sb p b{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--y);font:800 15px Archivo}
+.clip{animation:clip 3.2s ease-in-out infinite;transform-origin:150px 60px}
+@keyframes clip{0%,15%{transform:translateY(-34px) rotate(-8deg)}40%,80%{transform:translateY(0) rotate(0)}100%{transform:translateY(-34px) rotate(-8deg)}}
+.chk{animation:chk 3.2s infinite;opacity:0}
+@keyframes chk{0%,45%{opacity:0}55%,85%{opacity:1}100%{opacity:0}}
+</style>
 <section class="band soft">
   <div class="wrap">
     <div class="center"><h2>Abra a gaveta. Escolha o objeto. Siga a ficha.</h2><p>O kit é organizado pelo que você tem em casa. Achou um pregador? Tem 31 atividades com ele.</p></div>
     <div class="steps">
       <div class="step"><b>1</b><h3>Abra a gaveta</h3><p>Veja o que tem à mão hoje: pano, colher, baralho, tampinha, feijão.</p></div>
-      <div class="step"><b>2</b><h3>Escolha pelo objeto</h3><p>Cada módulo tem 31 fichas, do nível leve ao desafio, com o tempo marcado.</p></div>
+      <div class="step"><b>2</b><h3>Escolha pelo objeto</h3><p>Cada gaveta tem 31 fichas, do nível leve ao desafio, com o tempo marcado.</p></div>
       <div class="step"><b>3</b><h3>Siga a ficha e converse</h3><p>Passo a passo curto, versão mais fácil e uma pergunta para ouvir as histórias dela.</p></div>
+    </div>
+    <div class="demo" data-old="1">
+      <h3>Ficha 01-01 “Roupa no varal” em 3 passos</h3>
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="pg" viewBox="0 0 14 44"><rect x="1" y="0" width="12" height="44" rx="3" fill="#d9a066"/><path d="M7 3v38" stroke="#b07a45" stroke-width="1.5"/><circle cx="7" cy="15" r="4.5" fill="none" stroke="#9aa3a0" stroke-width="2.5"/></symbol></defs></svg>
+      <ol class="sb">
+        <li><svg viewBox="0 0 200 150" role="img" aria-label="Pano dobrado e dois pregadores sobre a mesa, ao lado de uma caixa"><rect x="0" y="138" width="200" height="12" fill="#e7f2ee"/><rect x="100" y="80" width="88" height="58" rx="4" fill="#c99a6a"/><rect x="100" y="72" width="88" height="10" rx="4" fill="#ddb68a"/><rect x="14" y="110" width="72" height="28" rx="5" fill="#ffc629"/><rect x="14" y="120" width="72" height="5" fill="#0d5c46"/><use href="#pg" x="30" y="62" width="14" height="44" transform="rotate(-70 37 84)"/><use href="#pg" x="56" y="60" width="14" height="44" transform="rotate(-110 63 82)"/></svg><p><b>1</b>Separe 1 pano e 2 pregadores.</p></li>
+        <li><svg viewBox="0 0 200 150" role="img" aria-label="Pano preso pelas duas pontas na borda da caixa com dois pregadores"><rect x="0" y="138" width="200" height="12" fill="#e7f2ee"/><rect x="26" y="80" width="148" height="58" rx="4" fill="#c99a6a"/><path d="M40 78 L160 78 L156 126 Q100 134 44 126 Z" fill="#ffc629"/><path d="M42 104 Q100 110 158 104" stroke="#0d5c46" stroke-width="4" fill="none"/><rect x="26" y="72" width="148" height="10" rx="4" fill="#ddb68a"/><use href="#pg" x="34" y="54" width="14" height="44"/><use href="#pg" x="152" y="54" width="14" height="44"/></svg><p><b>2</b>Prenda as duas pontas do pano na borda da caixa.</p></li>
+        <li><svg viewBox="0 0 200 150" role="img" aria-label="Um pregador foi solto e a ponta do pano caiu; o outro continua preso"><rect x="0" y="138" width="200" height="12" fill="#e7f2ee"/><rect x="26" y="80" width="148" height="58" rx="4" fill="#c99a6a"/><path d="M40 78 L96 80 Q132 96 146 136 L58 130 Q44 110 40 78 Z" fill="#ffc629"/><path d="M44 104 Q90 108 128 112" stroke="#0d5c46" stroke-width="4" fill="none"/><rect x="26" y="72" width="148" height="10" rx="4" fill="#ddb68a"/><use href="#pg" x="34" y="54" width="14" height="44"/><path d="M160 66 Q166 40 150 26" stroke="#0d5c46" stroke-width="2.5" stroke-dasharray="4 4" fill="none"/><path d="M146 30l4-6 6 4" stroke="#0d5c46" stroke-width="2.5" fill="none"/><use href="#pg" x="122" y="6" width="14" height="44" transform="rotate(-25 129 28)"/><circle cx="176" cy="24" r="14" fill="#16a34a"/><path d="M169 24l5 5 9-10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg><p><b>3</b>Solte uma ponta de cada vez. Depois prenda de novo.</p></li>
+      </ol>
+      <svg viewBox="0 0 520 170" style="display:none" aria-hidden="true">
+        <rect x="40" y="96" width="440" height="60" rx="8" fill="#c99a6a"/><rect x="40" y="96" width="440" height="10" rx="5" fill="#ddb68a"/>
+        <path d="M70 100 Q260 70 450 100 L450 140 Q260 120 70 140Z" fill="#ffc629"/><path d="M70 118 Q260 92 450 118" stroke="#0d5c46" stroke-width="4" fill="none"/>
+        <g class="clip"><rect x="118" y="44" width="64" height="16" rx="4" fill="#d9a066" transform="rotate(90 150 60)"/><circle cx="150" cy="62" r="7" fill="none" stroke="#9aa3a0" stroke-width="3"/></g>
+        <g class="chk"><circle cx="420" cy="44" r="22" fill="#16a34a"/><path d="M409 44l8 8 15-16" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+      </svg>
     </div>
   </div>
 </section>
 
+<style>
+.anat{display:grid;gap:30px;margin-top:36px;align-items:center}
+@media(min-width:900px){.anat{grid-template-columns:1fr 1fr}}
+.big{background:var(--paper);border-radius:14px;padding:26px;box-shadow:0 10px 30px rgba(13,92,70,.15);border:1px solid var(--line);font-size:16px}
+.big h4{font:800 26px/1.1 Archivo;font-stretch:110%;margin:4px 0 10px}
+.big .meta{background:var(--g2);border-radius:8px;padding:8px 12px;margin-bottom:12px;font-weight:700}
+.big ol{padding-left:22px;margin:0 0 12px}
+.big .row{border-top:1px dashed var(--line);padding-top:10px;margin-top:10px}
+.big .talk{background:var(--y2);border-left:5px solid var(--y);padding:10px 12px;font-weight:800;margin-top:12px}
+.scene{position:relative;padding:48px 30px 60px;border-radius:24px;background:radial-gradient(120% 90% at 50% 20%,#1a7a5e,#0a3f31);perspective:1400px;overflow:hidden}
+.scene .floor2{position:absolute;left:10%;right:10%;bottom:22px;height:50px;border-radius:50%;background:rgba(0,0,0,.4);filter:blur(18px)}
+.scene .board{position:relative;z-index:2;background:linear-gradient(160deg,#ddb07a,#b98250);border-radius:18px;padding:34px 14px 14px;transform:rotateX(9deg) rotateY(-13deg) rotateZ(-2deg);box-shadow:-22px 34px 44px rgba(0,0,0,.45),inset 0 -5px 0 rgba(0,0,0,.18)}
+.scene .clipm{position:absolute;top:-8px;left:50%;width:130px;height:36px;margin-left:-65px;border-radius:8px 8px 14px 14px;background:linear-gradient(#eef2f0,#9aa3a0);box-shadow:0 6px 10px rgba(0,0,0,.3);z-index:3}
+.scene .clipm::after{content:"";position:absolute;left:50%;top:8px;width:30px;height:12px;margin-left:-15px;border-radius:8px;border:3px solid #7d8784}
+.scene .big{box-shadow:0 3px 0 rgba(0,0,0,.1);border:0;border-radius:6px}
+.scene .cloth{position:absolute;z-index:1;right:-40px;bottom:-30px;width:230px;height:130px;background:var(--y);border-radius:14px;transform:rotate(-16deg);box-shadow:0 14px 24px rgba(0,0,0,.35)}
+.scene .cloth::after{content:"";position:absolute;left:0;right:0;top:30px;height:8px;background:var(--g)}
+.scene .peg2{position:absolute;z-index:3;left:14px;bottom:18px;width:130px;transform:rotate(-14deg);filter:drop-shadow(0 8px 8px rgba(0,0,0,.4))}
+@media(max-width:600px){.scene{padding:38px 12px 50px}.scene .board{transform:rotateX(5deg) rotateY(-5deg) rotateZ(-1deg)}.scene .peg2{width:96px}}
+.why{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.big.fx{padding:0;overflow:hidden;font-size:15px;line-height:1.4}
+.fx .fh{background:var(--g);color:#fff;padding:16px 18px;display:flex;gap:12px;align-items:center}
+.fx .fh svg{width:50px;height:50px;flex:none;background:#fff;border-radius:12px;padding:4px}
+.fx .fh small{display:block;font:800 12px 'Nunito Sans';color:var(--y)}
+.fx .fh h4{margin:2px 0 0;color:#fff;font-size:24px}
+.fx .bd{padding:16px 18px 18px}
+.fx .chips{display:flex;flex-wrap:wrap;gap:6px}
+.fx .chips span{background:var(--g2);color:var(--g);font-weight:800;font-size:13px;border-radius:999px;padding:4px 11px}
+.fx .chips span:first-child{background:var(--y);color:var(--ink)}
+.fx .lab{display:block;font:800 15px Archivo;color:var(--g);margin:14px 0 7px}
+.fx .sep{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.fx .sep div{display:flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:8px;font-weight:700;font-size:13.5px;line-height:1.25}
+.fx .sep svg{width:34px;height:34px;flex:none}
+.fx ol.st{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:8px}
+.fx ol.st li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start}
+.fx ol.st li::before{content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--g);color:#fff;font:800 14px Archivo}
+.fx ol.st li:last-child::before{content:"✓";background:var(--buy)}
+.fx .lv{display:grid;gap:8px;margin-top:14px}
+@media(min-width:420px){.fx .lv{grid-template-columns:1fr 1fr}}
+.fx .lv div{border-radius:10px;padding:10px 12px;font-size:13.5px;line-height:1.35}
+.fx .lv .e{background:var(--g2)}.fx .lv .h{background:#fbebe5}
+.fx .lv b{display:block;font:800 14px Archivo;margin-bottom:3px;color:var(--g)}.fx .lv .h b{color:#b5452f}
+.fx .talk2{margin-top:14px;background:var(--y);border-radius:16px 16px 16px 4px;padding:12px 14px;font-weight:800;line-height:1.3;box-shadow:0 4px 0 #e0a800}
+.fx .talk2 span{display:block;font-size:12.5px;color:var(--g);margin-bottom:2px}
+.fx .foot{margin-top:16px;padding-top:10px;border-top:1.5px dashed var(--line);display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;font-weight:700;color:var(--soft)}
+.fx .foot i{display:inline-block;width:13px;height:13px;border:2px solid var(--soft);border-radius:50%;vertical-align:-2px;margin-right:4px}
+.why li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.why i{font-style:normal;display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--g);color:#fff;font-weight:900}
+</style>
 <section class="band">
   <div class="wrap">
-    <div class="center"><h2>Veja uma ficha por dentro</h2><p>Todas as 310 fichas seguem o mesmo formato. Este é um trecho real do kit.</p></div>
+    <div class="center"><h2>Cada ficha é uma atividade pronta para a mesa</h2><p>Você separa dois objetos da gaveta e, em 6 minutos, ela está mexendo as mãos e contando uma história. Esta é a ficha 01-02, de pregadores.</p></div>
     <div class="anat">
-      <div class="big">
-        <div class="id" style="color:var(--g);font-weight:800">Pregadores de roupa · 01-02</div>
-        <h4>Conserto à vista</h4>
-        <div class="meta">6 min · leve · Separe: 1 pregador de mola macia e 1 pano leve</div>
-        <ol><li>Abra o pano na mesa com as pontas à vista.</li><li>Marque uma dobra do pano com o pregador.</li><li>Abra o pano para mostrar onde faria o reparo.</li><li>Confira: a dobra marcada e o ponto de reparo achado.</li></ol>
-        <div class="row"><b>Mais fácil:</b> o acompanhante forma a dobra e a pessoa só coloca o pregador.</div>
-        <div class="row"><b>Mais difícil:</b> duas duplas em rodadas; quem observou propõe uma mudança.</div>
-        <div class="talk">Puxe conversa: quem fazia os consertos de roupa na sua casa?</div>
-      </div>
+      <div class="scene" aria-label="Ficha 01-02 presa numa prancheta, com pano e pregador sobre a mesa"><div class="floor2" aria-hidden="true"></div><div class="cloth" aria-hidden="true"></div><div class="board"><span class="clipm" aria-hidden="true"></span>
+      <div class="big fx">
+        <div class="fh"><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="20" width="40" height="12" rx="3" fill="#d9a066"/><circle cx="22" cy="26" r="5" fill="none" stroke="#9aa3a0" stroke-width="3"/></svg><div><small>Gaveta 01 · Pregadores · Ficha 01-02</small><h4>Conserto à vista</h4></div></div>
+        <div class="bd">
+        <div class="chips"><span>6 minutos</span><span>Nível leve</span><span>Coordenação das mãos</span></div>
+        <b class="lab">Separe</b>
+        <div class="sep"><div><svg viewBox="0 0 52 52" aria-hidden="true"><rect x="6" y="20" width="40" height="12" rx="3" fill="#d9a066"/><circle cx="22" cy="26" r="5" fill="none" stroke="#9aa3a0" stroke-width="3"/></svg>1 pregador de mola macia</div><div><svg viewBox="0 0 52 52" aria-hidden="true"><path d="M8 14h36v26H8z" fill="#ffc629"/><path d="M8 34h36" stroke="#0d5c46" stroke-width="3"/></svg>1 pano leve</div></div>
+        <b class="lab">Passo a passo</b>
+        <ol class="st"><li>Abra o pano na mesa com as pontas à vista.</li><li>Marque uma dobra do pano com o pregador.</li><li>Abra o pano para mostrar onde faria o reparo.</li><li>Pronto: a dobra marcada e o ponto de reparo achado.</li></ol>
+        <div class="lv"><div class="e"><b>Dia de pouca disposição</b>O acompanhante forma a dobra e a pessoa só coloca o pregador.</div><div class="h"><b>Grupo animado</b>Duas duplas em rodadas; quem observou propõe uma mudança.</div></div>
+        <div class="talk2"><span>Puxe conversa</span>Quem fazia os consertos de roupa na sua casa?</div>
+        <div class="foot"><span>Feito em ___/___</span><span><i></i>Gostou</span><span><i></i>Repetir</span><span><i></i>Trocar</span></div>
+        </div>
+      </div></div>
+      <svg class="peg2" viewBox="0 0 150 40" aria-hidden="true"><rect x="4" y="10" width="140" height="18" rx="4" fill="#d9a066"/><rect x="4" y="10" width="140" height="6" rx="3" fill="#e9bd8a"/><circle cx="56" cy="19" r="9" fill="none" stroke="#9aa3a0" stroke-width="4"/></svg></div>
       <ul class="why">
         <li><i>1</i><div><b>Lista do que separar, com quantidade.</b> Você junta tudo em um minuto.</div></li>
         <li><i>2</i><div><b>Passos curtos e um jeito claro de terminar.</b> Sem dúvida sobre quando parar.</div></li>
@@ -220,62 +257,249 @@ footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding
   </div>
 </section>
 
+<style>
+.app{margin-top:34px;background:#1d2522;border-radius:20px;padding:10px;box-shadow:0 24px 50px rgba(13,92,70,.28)}
+.win{background:#f6f8f7;border-radius:13px;overflow:hidden}
+.abar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:#fff;border-bottom:1px solid var(--line);padding:12px 16px}
+.abar b{font:800 15px Archivo;flex:1 1 220px}
+.prog{flex:1 1 200px;font-size:13px;color:var(--soft)}
+.prog i{display:block;height:8px;border-radius:9px;background:var(--g2);margin-top:4px;overflow:hidden}
+.prog i span{display:block;height:100%;background:var(--buy);width:0;transition:width .4s}
+.abody{display:grid;min-height:520px}
+@media(min-width:820px){.abody{grid-template-columns:300px minmax(0,1fr)}}
+.mods2{background:#fff;border-right:1px solid var(--line);max-height:560px;overflow-y:auto;padding:8px}
+@media(max-width:819px){.mods2{max-height:240px;border-right:0;border-bottom:1px solid var(--line)}}
+.mh{width:100%;text-align:left;background:none;border:0;border-radius:10px;padding:10px 10px;font:700 14px/1.3 'Nunito Sans';color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:8px;min-height:44px}
+.mh:hover{background:#f2f6f4}
+.mh small{color:var(--soft);font-weight:600;white-space:nowrap}
+.mh[aria-expanded=true]{background:var(--g2);color:var(--g)}
+.ls{list-style:none;margin:2px 0 8px;padding:0 0 0 10px}
+.ls[hidden]{display:none}
+.lb{width:100%;text-align:left;background:none;border:0;border-left:3px solid var(--line);padding:8px 10px;font:600 13.5px/1.35 'Nunito Sans';color:var(--soft);cursor:pointer;display:flex;gap:8px;align-items:flex-start;min-height:40px}
+.lb.on{border-left-color:var(--buy);color:var(--ink);font-weight:800;background:#f4faf6}
+.lb .d{flex:none;width:18px;height:18px;border-radius:50%;border:2px solid #c3cfca;margin-top:1px;display:grid;place-items:center;font-size:11px;color:#fff}
+.lb.done .d{background:var(--buy);border-color:var(--buy)}
+.view{padding:18px;max-height:560px;overflow-y:auto}
+.lban{position:relative;border-radius:14px;background:#fbf6ec;overflow:hidden;padding:22px 22px;min-height:130px;display:flex;align-items:center}
+.lban h4{position:relative;font:800 clamp(20px,2.6vw,28px)/1.1 Archivo;font-stretch:108%;color:var(--g);max-width:62%}
+.lban small{display:block;font:700 12px 'Nunito Sans';color:#a07a1c;margin-bottom:6px}
+.lban svg.bl{position:absolute;right:-30px;top:-20px;width:260px;height:200px}
+.lban svg.ob{position:absolute;right:30px;top:50%;width:90px;height:90px;transform:translateY(-50%)}
+.vtxt{font-size:15px;margin-top:14px}
+.vtxt h5{font:800 18px Archivo;margin:18px 0 6px}
+.vtxt ul,.vtxt ol{padding-left:20px;margin:6px 0}
+.vtxt li{margin:3px 0}
+.hint{text-align:center;font-size:13.5px;color:var(--soft);font-style:italic;margin-top:10px}
+.fk{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:10px}
+.fk p{margin-top:4px}
+.fk .pc{background:var(--y2);border-left:4px solid var(--y);padding:6px 9px;font-weight:700;margin-top:8px}
+.codes{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.codes span{background:#fff;border:1px solid var(--line);border-radius:8px;padding:4px 9px;font-weight:700;font-size:13px}
+.file{display:flex;align-items:center;gap:12px;border:2px solid var(--line);background:#fff;border-radius:12px;padding:12px;margin-top:16px}
+.file i{font-style:normal;background:#b5452f;color:#fff;font-weight:800;font-size:12px;padding:8px 7px;border-radius:6px}
+.file b{display:block;font-size:14px}
+.file small{color:var(--soft)}
+.file u{margin-left:auto;text-decoration:none;font-weight:800;color:var(--g);font-size:14px;white-space:nowrap}
+.vact{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.vact button{min-height:46px;border-radius:12px;font:800 15px 'Nunito Sans';padding:10px 16px;cursor:pointer}
+.ok{background:var(--buy);color:#fff;border:0}
+.ok.is{background:#fff;color:var(--buy);border:2px solid var(--buy)}
+.nx{background:#fff;color:var(--g);border:2px solid var(--line)}
+.tip{display:inline-block;margin-top:14px;background:var(--y);color:var(--ink);font-weight:800;font-size:13px;border-radius:999px;padding:6px 14px}
+.facts{display:grid;gap:14px;margin-top:26px}
+@media(min-width:760px){.facts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.facts div{background:#fff;border-radius:14px;padding:16px;font-size:15px}
+.facts b{display:block;color:var(--g);font-family:Archivo;font-size:17px;margin-bottom:4px}
+</style>
 <section class="band soft">
   <div class="wrap">
-    <div class="center"><h2>10 gavetas, 310 atividades</h2><p>No Completo você tem todos os módulos. O Básico traz as 10 fichas leves de cada um.</p></div>
-    <div class="mods" id="mods"></div>
-  </div>
-</section>
-
-<section class="band">
-  <div class="wrap">
-    <div class="center"><h2>Feito para quem está do lado</h2></div>
-    <div class="who">
-      <div><h3>Filho ou filha</h3><p>Visitou o pai ou a mãe e não sabe o que fazer além da TV? Abra uma ficha, sente à mesa e ouça uma história que você nunca tinha ouvido.</p></div>
-      <div><h3>Cuidador</h3><p>Uma atividade curta para encaixar entre o almoço e o descanso. A ficha diz o que separar, como conduzir e quando parar.</p></div>
-      <div><h3>Profissional</h3><p>Fisio, educador físico, TO ou grupo de convivência: escolha por objeto, tempo e nível. Atendimento em casa sem levar material.</p></div>
+    <div class="center"><h2>Como você recebe</h2><p>Tudo fica numa área de membros organizada por gaveta. Você abre no celular na hora ou imprime as fichas.</p></div>
+    <div style="text-align:center"><span class="tip">Toque nos módulos e nas aulas para explorar</span></div>
+    <div class="app" aria-label="Demonstração interativa da área de membros"><div class="win">
+      <div class="abar"><b>Mãos à Gaveta: Kit de Atividades para Idosos</b><div class="prog"><span id="pt">0 aulas concluídas</span><i><span id="pb"></span></i></div></div>
+      <div class="abody"><nav class="mods2" id="mods2" aria-label="Módulos"></nav><div class="view" id="view" aria-live="polite"></div></div>
+    </div></div>
+    <p class="hint">Demonstração com os módulos e as aulas reais do Kit Completo. Os textos das aulas de pregadores são trechos do kit.</p>
+    <div class="facts">
+      <div><b>Acesso por e-mail</b>logo após o pagamento. Pix aprovado em minutos.</div>
+      <div><b>Um módulo por objeto</b>10 fichas leves e 21 extras, do leve ao desafio.</div>
+      <div><b>PDF no fim de cada aula</b>para baixar, imprimir e marcar o que já fez.</div>
+      <div><b>Antes de começar</b>o que fazer e o que não fazer com cada objeto.</div>
     </div>
   </div>
 </section>
 
+<style>
+.who{display:grid;gap:18px;margin-top:34px}
+@media(min-width:900px){.who{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.who div{border-radius:16px;padding:24px;background:var(--g);color:#fff}
+.who div:nth-child(2){background:#124a3a}.who div:nth-child(3){background:#0a3f31}
+.who h3{color:var(--y);margin-bottom:10px}
+.who .aft{margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.2);color:#e2efe9}
+.who .aft b{color:#fff}
+</style>
+<section class="band">
+  <div class="wrap">
+    <div class="center"><h2>Como fica o dia a dia</h2><p>A mesma ficha muda a visita, a rotina e o atendimento.</p></div>
+    <div class="who">
+      <div><h3>Filho ou filha</h3><p><b>Antes:</b> a visita é a TV ligada e o “tá tudo bem”.</p><p class="aft"><b>Depois:</b> vocês separam feijão na mesa e ela conta como repartia a comida quando chegava visita. Uma história que você nunca tinha ouvido.</p></div>
+      <div><h3>Cuidador</h3><p><b>Antes:</b> a tarde é longa e você improvisa.</p><p class="aft"><b>Depois:</b> uma atividade de 10 minutos entre o almoço e o descanso. A ficha diz o que separar, como conduzir e quando parar.</p></div>
+      <div><h3>Profissional</h3><p><b>Antes:</b> você monta a sessão do zero e leva material na bolsa.</p><p class="aft"><b>Depois:</b> escolhe por objeto, tempo e nível com o que já está na casa do paciente. Fisio, educador físico, TO ou grupo de convivência.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.all{display:grid;gap:30px;margin-top:36px;align-items:center}
+@media(min-width:900px){.all{grid-template-columns:1fr 1fr}}
+.s3{position:relative;height:440px;border-radius:24px;background:radial-gradient(120% 90% at 50% 20%,#1a7a5e,#0a3f31);overflow:hidden;perspective:1400px}
+.s3 .fit{position:absolute;left:50%;top:50%;width:520px;height:420px;margin:-210px 0 0 -260px;transform-style:preserve-3d}
+@media(max-width:560px){.s3{height:360px}.s3 .fit{transform:scale(.72)}}
+.floor{position:absolute;left:40px;right:40px;bottom:30px;height:60px;border-radius:50%;background:rgba(0,0,0,.35);filter:blur(18px)}
+.box3{position:absolute;left:150px;top:110px;width:180px;height:240px;transform-style:preserve-3d;transform:rotateX(-10deg) rotateY(-32deg)}
+.box3 .f{position:absolute;inset:0;background:linear-gradient(160deg,#127055,#0d5c46 60%,#0a4a38);border-radius:4px;padding:18px 16px;color:#fff;transform:translateZ(30px);display:flex;flex-direction:column;justify-content:space-between;box-shadow:inset 0 0 0 2px rgba(255,255,255,.08)}
+.box3 .f small{font:800 11px 'Nunito Sans';color:var(--y)}
+.box3 .f b{font:800 30px/1 Archivo;font-stretch:112%}
+.box3 .f i{font-style:normal;background:var(--y);color:var(--ink);font:800 13px Archivo;border-radius:6px;padding:6px 8px;align-self:flex-start}
+.box3 .sd{position:absolute;top:0;left:0;width:60px;height:100%;background:#083a2c;transform:rotateY(90deg) translateZ(150px) translateX(0);transform-origin:center;display:grid;place-items:center}
+.box3 .sd span{writing-mode:vertical-rl;transform:rotate(180deg);color:var(--y);font:800 13px Archivo;letter-spacing:.02em}
+.box3 .tp{position:absolute;left:0;top:0;width:100%;height:60px;background:#1a8064;transform:rotateX(90deg) translateZ(30px)}
+.box3 .sd{left:120px;transform:rotateY(90deg) translateZ(30px)}
+.sh{position:absolute;width:120px;height:170px;background:#fff;border-radius:4px;box-shadow:0 18px 30px rgba(0,0,0,.35);border-top:14px solid var(--c);padding:10px;transform-style:preserve-3d}
+.sh b{display:block;font:800 12px/1.1 Archivo;color:var(--ink);margin-top:6px}
+.sh small{display:block;font-size:9px;color:var(--soft)}
+.sh .l{height:5px;background:#e6ece9;border-radius:3px;margin:6px 0}
+.sh svg{width:40px;height:40px}
+.ph3{position:absolute;right:40px;top:120px;width:96px;height:196px;background:#121a17;border-radius:18px;padding:6px;transform:rotateY(-24deg) rotateX(6deg) rotateZ(4deg);box-shadow:-14px 22px 30px rgba(0,0,0,.4)}
+.ph3 div{background:var(--paper);height:100%;border-radius:13px;padding:8px 7px;font-size:7px;line-height:1.3;color:var(--ink)}
+.ph3 b{display:block;font:800 10px Archivo;margin:2px 0 4px}
+.ph3 .k{background:var(--buy);color:#fff;border-radius:4px;text-align:center;padding:3px;font-weight:800;margin-top:6px}
+.bk{position:absolute;width:88px;height:120px;border-radius:3px 6px 6px 3px;color:#fff;padding:10px 8px;font:800 11px/1.1 Archivo;box-shadow:inset 6px 0 0 rgba(0,0,0,.2),0 14px 24px rgba(0,0,0,.35);display:flex;flex-direction:column;justify-content:flex-end}
+.bk em{font-style:normal;font:800 9px 'Nunito Sans';background:var(--y);color:var(--ink);border-radius:4px;padding:2px 5px;align-self:flex-start;margin-bottom:auto}
+.cap3{position:absolute;left:0;right:0;bottom:12px;text-align:center;color:#cfe3db;font-size:12px}
+.stackv{background:#fff;border-radius:18px;border:2px solid var(--line);padding:6px 22px}
+.it{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.it:last-child{border:0}
+.it span{color:var(--soft);font-size:15px;display:block}
+.it em{font-style:normal;font-weight:800;color:var(--g);background:var(--g2);border-radius:8px;padding:4px 10px;font-size:14px;white-space:nowrap}
+.it.bonus em{background:var(--y);color:var(--ink)}
+.tot{margin-top:18px;background:var(--g);color:#fff;border-radius:16px;padding:20px 22px;display:grid;gap:4px}
+.tot b{font:800 26px Archivo;color:var(--y)}
+</style>
+<section class="band">
+  <div class="wrap">
+    <div class="center"><h2>Tudo que você leva no Kit Completo</h2><p>Item por item, para você ver o que entra antes de escolher.</p></div>
+    <div class="all">
+      <div class="s3" role="img" aria-label="Mockup 3D do Kit Completo: caixa do kit, fichas em PDF, celular com uma ficha e os dois bônus"><div class="fit" id="s3">
+  <div class="floor"></div>
+  <div id="sheets"></div>
+  <div class="box3"><div class="tp"></div><div class="sd"><span>MÃOS À GAVETA</span></div><div class="f"><small>KIT COMPLETO</small><b>Mãos à Gaveta</b><span style="font-size:13px;color:#cfe3db">Atividades para idosos com o que já tem em casa</span><i>310 atividades · 10 gavetas</i></div></div>
+  <div class="ph3"><div><span style="color:var(--g);font-weight:800">Baralho · 04-01</span><b>Par de naipes</b><span>Separe as cartas vermelhas das pretas.</span><div class="k">Baixar PDF</div></div></div>
+  <div class="bk" style="left:70px;top:285px;background:#0a3f31;transform:rotate(-8deg)"><em>Bônus 1</em>Brincadeiras de Antigamente</div>
+  <div class="bk" style="left:330px;top:300px;background:#c2417a;transform:rotate(6deg)"><em>Bônus 2</em>Ficha de acompanhamento</div>
+</div><span class="cap3">Ilustração do kit digital: você recebe tudo em PDF na área de membros</span></div>
+      <div>
+        <div class="stackv" id="stackv"></div>
+        <div class="tot"><span>Tudo isso no Kit Completo</span><b>R$ 27</b><span style="color:#cfe3db;font-size:15px">Cerca de R$ 0,09 por atividade. Pagamento único, sem mensalidade.</span><span style="color:#cfe3db;font-size:15px">O Kit Básico sai por R$ 17, com 100 atividades.</span><a href="#pacotes" style="color:var(--y);font-weight:800;margin-top:6px">Ver os pacotes ↓</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.bon{display:grid;gap:18px;margin-top:30px}
+@media(min-width:760px){.bon{grid-template-columns:1fr 1fr}}
+.bon>div{background:var(--y2);border:2px dashed var(--y);border-radius:16px;padding:24px;display:grid;grid-template-columns:150px 1fr;gap:24px;align-items:center}
+@media(max-width:420px){.bon>div{grid-template-columns:1fr;justify-items:center;text-align:center}}
+.book{width:130px;aspect-ratio:2/3;position:relative;perspective:900px;margin:8px 0 18px}
+.book .in{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(-28deg) rotateX(4deg);animation:bk 6s ease-in-out infinite}
+@keyframes bk{0%,100%{transform:rotateY(-28deg) rotateX(4deg)}50%{transform:rotateY(-18deg) rotateX(2deg)}}
+.book .fr{position:absolute;inset:0;background:var(--img) center/cover;border-radius:2px 5px 5px 2px;transform:translateZ(9px);box-shadow:inset 4px 0 0 rgba(0,0,0,.18),inset 6px 0 6px rgba(255,255,255,.18)}
+.book .fr::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(110deg,rgba(255,255,255,.28),rgba(255,255,255,0) 35%)}
+.book .sp{position:absolute;top:0;left:-9px;width:18px;height:100%;background:#0a3f31;transform:rotateY(-90deg)}
+.book .pg{position:absolute;top:3px;left:calc(100% - 9px);width:16px;height:calc(100% - 6px);background:repeating-linear-gradient(90deg,#fffdf7 0 2px,#e7e0cf 2px 3px);transform:rotateY(90deg)}
+.book .bk2{position:absolute;inset:0;background:#0a3f31;border-radius:2px 5px 5px 2px;transform:translateZ(-9px)}
+.book .sw{position:absolute;left:8%;right:-14%;bottom:-16px;height:22px;border-radius:50%;background:rgba(0,0,0,.35);filter:blur(10px)}
+.bon em{font-style:normal;font-weight:800;background:var(--y);padding:3px 10px;border-radius:6px;font-size:14px}
+.bon h3{margin:12px 0 8px}
+.bk3{perspective:700px;padding:6px 10px 14px 0}
+.bcv{--bc:var(--g);position:relative;aspect-ratio:210/297;background:linear-gradient(115deg,rgba(255,255,255,.18),rgba(255,255,255,0) 40%),var(--bc);border-radius:2px 6px 6px 2px;padding:10px 9px 10px 14px;font:800 13px/1.1 Archivo;font-stretch:108%;color:#fff;display:flex;flex-direction:column;gap:6px;transform:rotateY(-22deg) rotateX(5deg);transform-origin:left center;box-shadow:inset 7px 0 0 rgba(0,0,0,.25),inset 9px 0 0 rgba(255,255,255,.12),2px 2px 0 #f7f3ea,4px 4px 0 #e6e0d2,6px 6px 0 #f7f3ea,8px 8px 0 #d9d2c2,16px 20px 24px rgba(0,0,0,.32)}
+.bcv small{font:800 8.5px 'Nunito Sans';color:var(--y);letter-spacing:.03em}
+.bcv svg{width:34px;height:34px;margin-top:auto;background:#fff;border-radius:8px;padding:3px}
+.bcv i{font-style:normal;font:800 8px 'Nunito Sans';background:var(--y);color:var(--ink);border-radius:4px;padding:2px 5px;align-self:flex-start}
+</style>
 <section class="band soft">
   <div class="wrap">
     <div class="center"><h2>Bônus do Kit Completo</h2></div>
     <div class="bon">
-      <div><em>Bônus 1</em><h3>Brincadeiras de Antigamente</h3><p>52 propostas em dupla ou em grupo: sarau de sala, programa de rádio, feira, armazém. Muitas sem nenhum objeto, só conversa.</p></div>
-      <div><em>Bônus 2</em><h3>Ficha de acompanhamento</h3><p>Uma folha para anotar as atividades que a pessoa mais gostou, o melhor horário e o que evitar. Ajuda a família e quem atende a falar a mesma língua.</p></div>
+      <div><div class="book" role="img" aria-label="Capa do bônus Brincadeiras de Antigamente em 3D"><div class="sw"></div><div class="in"><div class="bk2"></div><div class="pg"></div><div class="sp"></div><div class="fr" style="--img:url(img/bonus-brincadeiras.jpg)"></div></div></div><div><em>Bônus 1</em><h3>Brincadeiras de Antigamente</h3><p>52 propostas em dupla ou em grupo: sarau de sala, programa de rádio, feira, armazém. Muitas sem nenhum objeto, só conversa.</p></div></div>
+      <div><div class="book" role="img" aria-label="Capa do bônus Ficha de acompanhamento em 3D"><div class="sw"></div><div class="in" style="animation-delay:-3s"><div class="bk2"></div><div class="pg"></div><div class="sp"></div><div class="fr" style="--img:url(img/bonus-ficha.jpg)"></div></div></div><div><em>Bônus 2</em><h3>Ficha de acompanhamento</h3><p>Uma folha para anotar as atividades que a pessoa mais gostou, o melhor horário e o que evitar. Ajuda a família e quem atende a falar a mesma língua.</p></div></div>
     </div>
   </div>
 </section>
 
+<style>
+.packs{display:grid;gap:22px;margin-top:36px;align-items:stretch}
+@media(min-width:820px){.packs{grid-template-columns:1fr 1.12fr}}
+.pack{background:#fff;border:2px solid var(--line);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:14px;position:relative}
+.pack.best{border:3px solid var(--buy);box-shadow:0 16px 40px rgba(22,163,74,.18)}
+.ribbon{position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:var(--y);font-weight:800;padding:6px 16px;border-radius:999px;font-size:15px;white-space:nowrap}
+.price{font:800 clamp(48px,6vw,64px)/1 Archivo;color:var(--g)}
+.price small{display:block;font-size:16px;line-height:1.35;color:var(--soft);font-family:"Nunito Sans";font-weight:700;margin-top:7px}
+.pt{font-size:14px;color:var(--soft)}
+.pack ul{list-style:none;padding:0;margin:0}
+.pack li{padding:6px 0 6px 30px;position:relative;border-bottom:1px solid #eef2f0}
+.pack li::before{content:"✓";position:absolute;left:4px;color:var(--buy);font-weight:900}
+.pack li.out{color:#8a958f}.pack li.out::before{content:"✕";color:#c0c7c3}
+.pack .btn{width:100%;margin-top:auto}
+.per{background:var(--y2);border-radius:10px;padding:8px 12px;font-weight:800;color:var(--g);font-size:15px}
+</style>
 <section class="band" id="pacotes">
   <div class="wrap">
     <div class="center"><h2>Escolha o seu pacote</h2><p>Pagamento único. Acesso na hora, no celular ou no computador.</p></div>
     <div class="packs">
       <div class="pack">
-        <h3>Kit Básico</h3>
-        <p>Para começar com as atividades leves.</p>
+        <h3>Kit Básico</h3><p>Para começar com as atividades leves.</p>
         <div class="price">R$ 17<small>ou em até 3x no cartão</small></div>
-        <small class="payment-terms">Pagamento único · sem mensalidade · acesso vitalício</small>
+        <span class="pt">Pagamento único · sem mensalidade · acesso vitalício</span>
         <ul><li>100 atividades leves (10 de cada gaveta)</li><li>Fichas com passo a passo, variações e Puxe conversa</li><li>Garantia de 7 dias</li><li class="out">As outras 210 atividades</li><li class="out">Brincadeiras de Antigamente</li><li class="out">Ficha de acompanhamento</li></ul>
         <button class="btn ghost" type="button" id="openUp">Quero o Básico</button>
       </div>
       <div class="pack best">
-        <span class="ribbon">Recomendado</span>
-        <h3>Kit Completo</h3>
-        <p>Todas as gavetas, todos os níveis e os dois bônus.</p>
+        <span class="ribbon">Escolha de quem já comprou</span>
+        <h3>Kit Completo</h3><p>Todas as gavetas, todos os níveis e os dois bônus.</p>
         <div class="price">R$ 27<small>ou em até 3x no cartão</small></div>
-        <small class="payment-terms">Pagamento único · sem mensalidade · acesso vitalício</small>
-        <ul><li><b>310 atividades</b> em 10 gavetas, do leve ao desafio</li><li>Inclui as 100 do Básico</li><li>Variação mais fácil e mais difícil em cada ficha</li><li>Bônus: Brincadeiras de Antigamente (52)</li><li>Bônus: Ficha de acompanhamento</li><li>Garantia de 7 dias</li></ul>
+        <div class="per">310 atividades: cerca de R$ 0,09 cada</div>
+        <span class="pt">Pagamento único · sem mensalidade · acesso vitalício</span>
+        <ul><li><b>310 atividades</b> em 10 gavetas, do leve ao desafio</li><li>Inclui as 100 do Básico</li><li>Todas as fichas em PDF para imprimir</li><li>Variação mais fácil e mais difícil em cada ficha</li><li>Bônus: Brincadeiras de Antigamente (52)</li><li>Bônus: Ficha de acompanhamento</li><li>Garantia de 7 dias</li></ul>
         <a class="btn" href="https://pay.kiwify.com.br/nveZybe">Quero o Kit Completo</a>
       </div>
     </div>
   </div>
 </section>
 
+<style>
+.guar{display:grid;gap:22px;justify-items:center;text-align:center;max-width:720px;margin:0 auto}
+.guar p{max-width:34em;margin-left:auto;margin-right:auto}
+.seal{width:190px;height:218px;margin:0 auto;transform:rotate(-4deg);filter:drop-shadow(0 16px 18px rgba(0,0,0,.28))}
+details{background:#fff;border:2px solid var(--line);border-radius:14px;padding:16px 20px;margin-top:12px}
+summary{font-weight:800;cursor:pointer;font-size:18px}
+details p{margin-top:10px;color:var(--soft)}
+.final{background:var(--g);color:#fff;text-align:center}
+.final p{color:#e2efe9;margin:14px auto 28px;max-width:34em}
+.bar{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);z-index:30;width:min(720px,calc(100% - 24px));background:var(--ink);color:#fff;border-radius:18px;padding:10px 10px 10px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px;box-shadow:0 12px 30px rgba(0,0,0,.3);transition:transform .35s ease}
+.bar.on{transform:translate(-50%,0)}
+.bar .t{line-height:1.25;font-size:15px}
+.bar .t b{color:var(--y);font-family:Archivo;font-size:17px}
+.bar .t small{display:block;color:#b9cfc6;font-size:13px}
+.bar .btn{padding:12px 20px;font-size:16px;white-space:nowrap;box-shadow:none}
+@media(max-width:420px){.bar .t small{display:none}}
+@media(prefers-reduced-motion:reduce){.bar{transition:none}}
+footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding:28px max(5vw,16px) 110px}
+</style>
 <section class="band soft">
   <div class="guar">
-    <svg class="seal" viewBox="0 0 170 170" aria-hidden="true"><circle cx="85" cy="85" r="80" fill="#ffc629"/><circle cx="85" cy="85" r="66" fill="none" stroke="#0d5c46" stroke-width="3" stroke-dasharray="4 5"/><text x="85" y="80" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="46" fill="#0d5c46">7</text><text x="85" y="104" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="17" fill="#0d5c46">DIAS DE</text><text x="85" y="123" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="17" fill="#0d5c46">GARANTIA</text></svg>
+    <svg class="seal" viewBox="0 0 200 230" aria-hidden="true"><defs><linearGradient id="sg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe58a"/><stop offset=".5" stop-color="#ffc629"/><stop offset="1" stop-color="#d99a00"/></linearGradient><linearGradient id="sg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17795c"/><stop offset="1" stop-color="#0a3f31"/></linearGradient><rect id="sq" x="-72" y="-72" width="144" height="144" rx="6"/></defs><path d="M64 148 L42 218 L62 207 L74 226 L98 160Z" fill="#0a3f31"/><path d="M136 148 L158 218 L138 207 L126 226 L102 160Z" fill="#0d5c46"/><g transform="translate(100,100)" fill="#e5a800"><use href="#sq"/><use href="#sq" transform="rotate(7.5)"/><use href="#sq" transform="rotate(15)"/><use href="#sq" transform="rotate(22.5)"/><use href="#sq" transform="rotate(30)"/><use href="#sq" transform="rotate(37.5)"/><use href="#sq" transform="rotate(45)"/><use href="#sq" transform="rotate(52.5)"/><use href="#sq" transform="rotate(60)"/><use href="#sq" transform="rotate(67.5)"/><use href="#sq" transform="rotate(75)"/><use href="#sq" transform="rotate(82.5)"/></g><circle cx="100" cy="100" r="88" fill="url(#sg1)" stroke="#d99a00" stroke-width="2"/><circle cx="100" cy="100" r="73" fill="url(#sg2)" stroke="#b37f00" stroke-width="2"/><circle cx="100" cy="100" r="65" fill="none" stroke="#ffc629" stroke-width="2" stroke-dasharray="3 5"/><ellipse cx="100" cy="58" rx="52" ry="20" fill="#fff" opacity=".14"/><text x="100" y="108" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="56" fill="#ffc629">7</text><text x="100" y="130" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="15" fill="#fff">DIAS DE</text><text x="100" y="148" text-anchor="middle" font-family="Archivo" font-weight="800" font-size="15" fill="#fff">GARANTIA</text></svg>
     <div><h2 style="font-size:clamp(26px,3vw,34px)">Teste por 7 dias sem risco</h2><p style="margin-top:12px">Abra as fichas, faça algumas atividades em casa ou no atendimento. Se achar que não é para você, peça o reembolso dentro de 7 dias e recebe o valor de volta. Vale para os dois pacotes.</p></div>
   </div>
 </section>
@@ -288,8 +512,8 @@ footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding
     <details><summary>E se a pessoa não quiser pegar nos objetos?</summary><p>Toda ficha tem uma versão mais fácil. Ela pode apontar, escolher, observar ou só conversar com a pergunta da ficha.</p></details>
     <details><summary>Serve para usar em atendimento ou grupo?</summary><p>Sim. A variação mais difícil traz rodadas em dupla, divisão de papéis e propostas para grupo.</p></details>
     <details><summary>Tem peças pequenas. É seguro?</summary><p>Os módulos com grãos, botões e tampinhas têm aviso de segurança e uma alternativa com peças maiores ou recipientes fechados. Faça sempre com acompanhamento.</p></details>
+    <details><summary>Dá para imprimir?</summary><p>Sim. As fichas vêm em PDF para baixar e imprimir, com espaço para marcar o dia em que a atividade foi feita. Se preferir, use direto no celular.</p></details>
     <details><summary>Como recebo o acesso?</summary><p>Logo depois do pagamento, por e-mail. Você abre no celular ou no computador.</p></details>
-    <details><summary>Qual a diferença entre o Básico e o Completo?</summary><p>O Básico tem 100 atividades leves. O Completo tem as 310, em todos os níveis, mais os bônus Brincadeiras de Antigamente e Ficha de acompanhamento.</p></details>
   </div>
 </section>
 
@@ -297,7 +521,7 @@ footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding
   <div class="wrap">
     <h2>O que tem na gaveta hoje?</h2>
     <p>Um pregador, um pano e cinco minutos já viram uma atividade e uma boa conversa.</p>
-    <a class="btn" href="#pacotes" style="background:var(--y);color:var(--ink);box-shadow:0 5px 0 #c99a10">Escolher meu pacote</a>
+    <a class="btn" href="#pacotes" style="background:var(--y);color:var(--ink);box-shadow:0 5px 0 #c99a10">Quero as 310 atividades</a>
   </div>
 </section>
 
@@ -305,31 +529,82 @@ footer{background:#0a3f31;color:#cfe3db;font-size:14px;text-align:center;padding
 
 <footer>Mãos à Gaveta: Kit de Atividades para Idosos · Produto digital<br>Conteúdo educativo. Não substitui acompanhamento médico, fisioterapêutico ou de terapia ocupacional.</footer>
 
-
+<style>
+.modal{position:fixed;inset:0;z-index:50;background:rgba(10,30,24,.72);display:grid;place-items:center;padding:16px}
+.modal[hidden]{display:none}
+.box{background:#fff;border-radius:20px;max-width:460px;width:100%;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.box .head{background:var(--g);color:#fff;padding:24px 24px 20px;text-align:center;position:relative}
+.box .head h3{font-size:27px;margin-top:10px}.box .head h3 span{color:var(--y)}
+.x{position:absolute;top:10px;right:12px;background:none;border:0;color:#fff;font-size:28px;cursor:pointer;width:44px;height:44px}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:20px 20px 6px}
+.cmp div{border-radius:12px;padding:14px;text-align:center;border:2px solid var(--line)}
+.cmp div.on{border-color:var(--buy);background:#effaf2}
+.cmp b{display:block;font:800 32px Archivo;color:var(--g)}
+.cmp small{display:block;color:var(--soft);font-size:14px}
+.plus{padding:10px 24px;margin:0;list-style:none}
+.plus li{padding:4px 0 4px 26px;position:relative}
+.plus li::before{content:"+";position:absolute;left:4px;color:var(--buy);font-weight:900}
+.act{padding:8px 20px 22px;text-align:center}.act .btn{width:100%}
+.skip{display:inline-block;margin-top:14px;color:var(--soft);font-size:15px}
+</style>
 <div class="modal" id="up" hidden role="dialog" aria-modal="true" aria-labelledby="upT">
   <div class="box">
-    <div class="head"><button class="x" type="button" id="closeUp" aria-label="Fechar">×</button><span class="tag" style="margin:0">Antes de continuar</span><h3 id="upT">Por mais <span>R$ 10</span> você leva o kit inteiro</h3></div>
+    <div class="head"><button class="x" type="button" id="closeUp" aria-label="Fechar">×</button><span class="tag" style="margin:0">Antes de continuar</span><h3 id="upT">Por mais <span>R$ 10</span> você leva as 310</h3></div>
     <div class="cmp"><div><small>Básico</small><b>100</b><small>atividades</small></div><div class="on"><small>Completo</small><b>310</b><small>atividades</small></div></div>
     <ul class="plus"><li>210 atividades a mais, até o nível desafio</li><li>Brincadeiras de Antigamente (52 propostas)</li><li>Ficha de acompanhamento</li></ul>
-    <div class="act"><small class="payment-terms">Pagamento único em qualquer pacote</small><a class="btn" href="https://pay.kiwify.com.br/nveZybe">Quero o Completo por R$ 27</a><br><a class="skip" href="https://pay.kiwify.com.br/PI3Z9iQ">Não, quero só o Básico por R$ 17</a></div>
+    <div class="act"><a class="btn" href="https://pay.kiwify.com.br/nveZybe" id="goC">Quero o Completo por R$ 27</a><br><a class="skip" href="https://pay.kiwify.com.br/PI3Z9iQ" id="goB">Não, quero só o Básico por R$ 17</a></div>
   </div>
 </div>
 
 <script>
 {
-const mods=[["Pregadores de roupa","peg"],["Tampinhas","cap"],["Feijão e grãos","bean"],["Baralho","card"],["Colheres e utensílios","spoon"],["Novelo e barbante","yarn"],["Jornal e revista","news"],["Garrafa PET","bottle"],["Botões","btn"],["Toalhas e panos","towel"]];
+const mods=[["Pregadores de roupa","#0d5c46","peg"],["Tampinhas","#2f7de1","cap"],["Feijão e grãos","#6b2f24","bean"],["Baralho","#b5452f","card"],["Colheres e utensílios","#5b6b64","spoon"],["Novelo e barbante","#c2417a","yarn"],["Jornal e revista","#3a3f3c","news"],["Garrafa PET","#1b8fb3","bottle"],["Botões","#8a6a00","btn"],["Toalhas e panos","#d4931a","towel"]];
 const ic={
 peg:'<rect x="6" y="20" width="40" height="12" rx="3" fill="#d9a066"/><circle cx="22" cy="26" r="5" fill="none" stroke="#9aa3a0" stroke-width="3"/>',
-cap:'<circle cx="18" cy="30" r="11" fill="#e0453a"/><circle cx="34" cy="22" r="11" fill="#2f7de1"/><circle cx="34" cy="22" r="7" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>',
+cap:'<circle cx="18" cy="30" r="11" fill="#e0453a"/><circle cx="34" cy="22" r="11" fill="#2f7de1"/>',
 bean:'<ellipse cx="26" cy="36" rx="20" ry="7" fill="#e8e1d6"/><g fill="#6b2f24"><ellipse cx="18" cy="30" rx="5" ry="3.5"/><ellipse cx="28" cy="27" rx="5" ry="3.5"/><ellipse cx="34" cy="33" rx="5" ry="3.5"/><ellipse cx="23" cy="35" rx="5" ry="3.5"/></g>',
 card:'<rect x="8" y="10" width="22" height="30" rx="3" fill="#fff" stroke="#14201b" stroke-width="2" transform="rotate(-10 19 25)"/><rect x="22" y="10" width="22" height="30" rx="3" fill="#fff" stroke="#14201b" stroke-width="2"/><path d="M33 20l4 6-4 6-4-6z" fill="#e0453a"/>',
 spoon:'<ellipse cx="16" cy="16" rx="8" ry="10" fill="#9aa3a0"/><rect x="13" y="24" width="6" height="22" rx="3" fill="#9aa3a0"/><rect x="30" y="8" width="5" height="38" rx="2.5" fill="#b67f45"/>',
-yarn:'<circle cx="24" cy="26" r="16" fill="#c2417a"/><path d="M12 18c8 4 16 4 24-2M10 28c10 4 20 4 28-4M14 36c8 2 16 0 22-6" stroke="#e98ab3" stroke-width="2.5" fill="none"/><path d="M38 34c6 4 8 8 6 12" stroke="#c2417a" stroke-width="2.5" fill="none"/>',
-news:'<rect x="8" y="10" width="36" height="32" rx="2" fill="#f3f0e8" stroke="#8a8f8c" stroke-width="2"/><rect x="13" y="15" width="26" height="6" fill="#14201b"/><g stroke="#8a8f8c" stroke-width="2"><path d="M13 27h26M13 32h26M13 37h16"/></g>',
-bottle:'<rect x="21" y="6" width="10" height="7" rx="2" fill="#2f7de1"/><path d="M19 14h14l4 8v20a4 4 0 0 1-4 4H19a4 4 0 0 1-4-4V22z" fill="#cfe8f5" stroke="#7fb8d8" stroke-width="2"/><rect x="15" y="26" width="22" height="8" fill="#16a34a"/>',
-btn:'<circle cx="20" cy="22" r="12" fill="#0d5c46"/><circle cx="35" cy="34" r="9" fill="#ffc629"/><g fill="#fff"><circle cx="16" cy="18" r="2"/><circle cx="24" cy="18" r="2"/><circle cx="16" cy="26" r="2"/><circle cx="24" cy="26" r="2"/></g><g fill="#8a6a00"><circle cx="32" cy="34" r="1.6"/><circle cx="38" cy="34" r="1.6"/></g>',
-towel:'<path d="M8 14h36v26H8z" fill="#ffc629"/><path d="M8 34h36" stroke="#0d5c46" stroke-width="3"/><path d="M8 38h36" stroke="#0d5c46" stroke-width="2"/><path d="M8 14h36" stroke="#e0ad1a" stroke-width="4"/>'};
-document.getElementById('mods').innerHTML=mods.map(([n,k])=>`<div class="mod"><svg viewBox="0 0 52 52" aria-hidden="true">${ic[k]}</svg><div><b>${n}</b><small>31 atividades</small></div></div>`).join('');
+yarn:'<circle cx="24" cy="26" r="16" fill="#c2417a"/><path d="M12 18c8 4 16 4 24-2M10 28c10 4 20 4 28-4" stroke="#e98ab3" stroke-width="2.5" fill="none"/>',
+news:'<rect x="8" y="10" width="36" height="32" rx="2" fill="#f3f0e8" stroke="#8a8f8c" stroke-width="2"/><rect x="13" y="15" width="26" height="6" fill="#14201b"/>',
+bottle:'<rect x="21" y="6" width="10" height="7" rx="2" fill="#2f7de1"/><path d="M19 14h14l4 8v20a4 4 0 0 1-4 4H19a4 4 0 0 1-4-4V22z" fill="#cfe8f5" stroke="#7fb8d8" stroke-width="2"/>',
+btn:'<circle cx="20" cy="22" r="12" fill="#0d5c46"/><circle cx="35" cy="34" r="9" fill="#ffc629"/>',
+towel:'<path d="M8 14h36v26H8z" fill="#ffc629"/><path d="M8 34h36" stroke="#0d5c46" stroke-width="3"/>'};
+document.getElementById('mgrid').innerHTML=mods.slice(0,9).map(([n,c])=>`<div class="mcard" style="--c:${c}">${n}<small>31 fichas</small></div>`).join('');
+{
+const O=[["🧷","Pregadores de roupa","pregadores","peg","Pregadores"],["🔵","Tampinhas","tampinhas","cap","Tampinhas"],["🫘","Feijão e grãos","feijão e grãos","bean","Feijão e grãos"],["🃏","Baralho","baralho","card","Baralho"],["🥄","Colheres e utensílios","utensílios de cozinha","spoon","Utensílios"],["🧶","Novelo e barbante","novelo e barbante","yarn","Novelo e barbante"],["📰","Jornal e revista","jornal e revista","news","Jornal e revista"],["🍶","Garrafa PET","garrafa PET","bottle","Garrafa PET"],["🔘","Botões","botões","btn","Botões"],["🧺","Toalhas e panos","toalhas e panos","towel","Toalhas e panos"]];
+const p2=n=>String(n).padStart(2,'0');
+const M=[{t:"📖 1. Comece aqui: leia primeiro",ic:"news",l:["💚 1.1. Você fez a escolha certa!","🎯 1.2. Direto ao ponto: como usar o kit em 3 passos","📋 1.3. Como ler uma ficha de atividade"].map(t=>({t}))},{t:"🧺 2. Antes da primeira atividade",ic:"towel",l:["🧺 2.1. O que você vai precisar","🪑 2.2. Preparando a mesa e o momento","⚠️ 2.3. O que fazer e o que não fazer","📈 2.4. Como escolher a atividade certa","☑️ 2.5. Checklist de preparação"].map(t=>({t}))}];
+O.forEach(([e,n,ln,ic,fn],i)=>{const c=p2(i+1);M.push({t:`${e} ${n} · 10 atividades leves`,ic,l:[{t:`✅ Antes de começar: ${ln} (o que fazer e o que não fazer)`,k:i?0:'antes'},{t:`Fichas ${c}-01 a ${c}-10`,r:[1,10],c,fn,k:i?0:'fichas'}]});M.push({t:`${e} ${n} · 21 atividades extras`,ic,l:[[11,17],[18,24],[25,31]].map(r=>({t:`Fichas ${c}-${p2(r[0])} a ${c}-${p2(r[1])}`,r,c,fn}))});});
+M.push({t:"🎁 Bônus: Brincadeiras de Antigamente e Ficha de acompanhamento",ic:"card",l:[{t:"✅ Antes de começar: como usar os bônus"},{t:"Brincadeiras de Antigamente 01 a 13",pdf:1},{t:"Brincadeiras de Antigamente 14 a 26",pdf:1},{t:"Brincadeiras de Antigamente 27 a 39",pdf:1},{t:"Brincadeiras de Antigamente 40 a 52",pdf:1},{t:"Ficha de acompanhamento",pdf:1}]});
+const FK=[["01-01 · Roupa no varal","2 pregadores de mola macia, 1 pano leve e 1 caixa baixa","5 min · leve · coordenação das mãos","Prenda duas pontas de um pano à borda de uma caixa. Desprenda uma ponta de cada vez.","O varal da sua primeira casa?"],["01-02 · Conserto à vista","1 pregador de mola macia e 1 pano leve","6 min · leve · coordenação das mãos","Marque uma dobra do pano com um pregador. Abra o pano para mostrar onde faria o reparo.","Quem fazia os consertos de roupa na sua casa?"],["01-03 · Recado da porta","1 pregador de mola macia e 1 papel em branco","7 min · leve · conversa e escolha","Dobre um bilhete e feche com pregador. Diga onde deixaria o aviso para ser visto.","Como vocês deixavam recados na porta?"]];
+const done=new Set();let cur=null,openM=2;
+const all=[];M.forEach((m,mi)=>m.l.forEach((l,li)=>all.push([mi,li])));
+const blob='<svg class="bl" viewBox="0 0 260 200" aria-hidden="true"><path d="M60 20c50-30 150-20 180 40s-10 130-80 130S10 150 20 100 20 45 60 20z" fill="#ffe3a0"/><path d="M120 60c40-20 110 0 120 50s-40 90-90 80-70-110-30-130z" fill="#cfe6dc"/></svg>';
+const body=(m,l)=>{
+ if(l.k==='antes')return `<h5>Pregadores de roupa: cuidados antes da primeira ficha</h5><p><b>Separe:</b> pregadores de mola macia, 2 ou 3 panos leves, folhas de papel e uma caixa baixa.</p><h5>✅ O que fazer</h5><ul><li>Teste cada pregador antes: ele precisa abrir sem esforço.</li><li>Deixe o pano apoiado na mesa, nunca solto no ar.</li><li>Comece com 1 ou 2 pregadores e aumente só se a pessoa pedir.</li></ul><h5>⛔ O que não fazer</h5><ul><li>Não use pregadores de mola dura ou quebrados.</li><li>Não apresse: segurar e soltar devagar já é a atividade.</li><li>Não insista se a mão cansar. Troque pela variação mais fácil.</li></ul>`;
+ if(l.k==='fichas')return `<p style="text-align:center"><i>📥 O PDF desta aula, para baixar e imprimir, está no final da página.</i></p>`+FK.map(f=>`<div class="fk"><b>${f[0]}</b><p><b>Objetos:</b> ${f[1]}</p><p><b>Tempo e nível:</b> ${f[2]}</p><p>${f[3]}</p><div class="pc">Puxe conversa: ${f[4]}</div></div>`).join('')+`<p class="hint">E mais 7 fichas nesta aula, cada uma com variação mais fácil e mais difícil.</p>`;
+ if(l.r){const a=[];for(let n=l.r[0];n<=l.r[1];n++)a.push(`${l.c}-${p2(n)}`);return `<p>${a.length} fichas nesta aula, cada uma com objetos, tempo, nível, passo a passo, variações e a pergunta para puxar conversa.</p><div class="codes">${a.map(x=>`<span>${x}</span>`).join('')}</div>`;}
+ return `<p class="hint">Nesta demonstração mostramos o texto completo só nas aulas de pregadores. No kit, esta aula traz o conteúdo completo.</p>`;
+};
+const file=l=>{if(l.r){const nm=`${l.fn} - fichas ${l.c}-${p2(l.r[0])} a ${l.c}-${p2(l.r[1])}.pdf`;return `<div class="file"><i>PDF</i><div><b>${nm}</b><small>${l.r[1]-l.r[0]+1} fichas para imprimir</small></div><u>Baixar</u></div>`;}if(l.pdf)return `<div class="file"><i>PDF</i><div><b>${l.t}.pdf</b><small>para imprimir</small></div><u>Baixar</u></div>`;return '';};
+const nav=document.getElementById('mods2'),view=document.getElementById('view');
+const drawNav=()=>{nav.innerHTML=M.map((m,mi)=>`<button class="mh" type="button" data-m="${mi}" aria-expanded="${mi===openM}"><span>${m.t}</span><small>${m.l.length} aulas</small></button><ul class="ls" ${mi===openM?'':'hidden'}>${m.l.map((l,li)=>{const id=mi+'-'+li;return `<li><button class="lb ${cur===id?'on':''} ${done.has(id)?'done':''}" type="button" data-l="${id}"><span class="d">${done.has(id)?'✓':''}</span><span>${l.t}</span></button></li>`}).join('')}</ul>`).join('');};
+const prog=()=>{document.getElementById('pt').textContent=`${done.size} de ${all.length} aulas concluídas`;document.getElementById('pb').style.width=(done.size/all.length*100)+'%';};
+const show=id=>{cur=id;const [mi,li]=id.split('-').map(Number);openM=mi;const m=M[mi],l=m.l[li];
+ view.innerHTML=`<div class="lban">${blob}<svg class="ob" viewBox="0 0 52 52" aria-hidden="true">${ic[m.ic]}</svg><h4><small>${m.t.replace(/^\S+\s/,'')}</small>${l.t.replace(/^[^\wA-Za-zÀ-ÿ]+\s?/,'')}</h4></div><div class="vtxt">${body(m,l)}</div>${file(l)}<div class="vact"><button class="ok ${done.has(id)?'is':''}" type="button" id="okb">${done.has(id)?'✓ Aula concluída':'Marcar como concluída'}</button><button class="nx" type="button" id="nxb">Próxima aula →</button></div>`;
+ view.scrollTop=0;drawNav();prog();};
+nav.addEventListener('click',e=>{stop();const h=e.target.closest('.mh');if(h){const mi=+h.dataset.m;openM=openM===mi?-1:mi;drawNav();return;}const b=e.target.closest('.lb');if(b)show(b.dataset.l);});
+view.addEventListener('click',e=>{if(e.target.id==='okb'){stop();done.has(cur)?done.delete(cur):done.add(cur);show(cur);}if(e.target.id==='nxb'){stop();const i=all.findIndex(([a,b])=>a+'-'+b===cur);const n=all[(i+1)%all.length];show(n[0]+'-'+n[1]);}});
+let demo=null;const seq=['2-0','2-1','3-0','4-1'];let si=0;
+const stop=()=>{if(demo){clearInterval(demo);demo=null;}};
+show('2-0');
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const io=new IntersectionObserver(es=>{if(es[0].isIntersecting&&demo===null&&si===0){demo=setInterval(()=>{si++;if(si>=seq.length){stop();return;}if(si===2)done.add('2-1');show(seq[si]);},3500);io.disconnect();}},{threshold:.4});io.observe(view);}
+}
+const pos=[[40,40,-14,-18],[95,22,-6,-12],[300,30,8,14],[355,55,15,20]];
+document.getElementById('sheets').innerHTML=[mods[0],mods[2],mods[1],mods[5]].map(([n,c,k],i)=>`<div class="sh" style="--c:${c};left:${pos[i][0]}px;top:${pos[i][1]}px;transform:rotateZ(${pos[i][2]}deg) rotateY(${pos[i][3]}deg)"><svg viewBox="0 0 52 52" aria-hidden="true">${ic[k]}</svg><b>${n}</b><small>31 fichas em PDF</small><div class="l"></div><div class="l" style="width:70%"></div><div class="l" style="width:85%"></div></div>`).join('');
+const items=[["10 gavetas de atividades","310 fichas, 31 por objeto, do leve ao desafio","310 fichas"],["PDFs para imprimir","todas as fichas, com espaço para marcar o dia em que fez","51 PDFs"],["Variação mais fácil e mais difícil","para o dia de pouca disposição e para grupo","em todas"],["Guia de início","o que fazer e o que evitar antes da primeira atividade","incluso"],["Bônus: Brincadeiras de Antigamente","52 propostas em dupla ou grupo","bônus"],["Bônus: Ficha de acompanhamento","o que ela mais gostou, melhor horário, o que evitar","bônus"]];
+document.getElementById('stackv').innerHTML=items.map(([t,s,e])=>`<div class="it ${e=='bônus'?'bonus':''}"><div><b>${t}</b><span>${s}</span></div><em>${e}</em></div>`).join('');
 const bar=document.getElementById('bar');
 const hero=document.querySelector('.hero');
 const packs=document.getElementById('pacotes');
@@ -341,9 +616,8 @@ const ioP=new IntersectionObserver(es=>{atPacks=es[0].isIntersecting;setBar();},
 ioP.observe(packs);
 const up=document.getElementById('up');
 document.getElementById('openUp').addEventListener('click',()=>{up.hidden=false;});
-document.getElementById('closeUp').addEventListener('click',()=>{up.hidden=true;});
+['closeUp'].forEach(id=>document.getElementById(id).addEventListener('click',()=>{up.hidden=true;}));
 up.addEventListener('click',e=>{if(e.target===up)up.hidden=true;});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')up.hidden=true;});
 }
 </script>
 <script>
